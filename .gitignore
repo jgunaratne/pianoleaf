@@ -1,0 +1,16 @@
+.DS_Store
+.env
+
+# Web
+node_modules/
+dist/
+*.local
+
+# Xcode
+.build/
+DerivedData/
+xcuserdata/
+
+# Downloaded recordings
+tools/.cache/
+__pycache__/

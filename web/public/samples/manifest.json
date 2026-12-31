@@ -1,0 +1,3013 @@
+{
+ "instruments": {
+  "bassoon": [
+   {
+    "file": "bassoon_34.m4a",
+    "root": 33.999
+   },
+   {
+    "file": "bassoon_37.m4a",
+    "root": 37.001
+   },
+   {
+    "file": "bassoon_41.m4a",
+    "root": 41.002
+   },
+   {
+    "file": "bassoon_45.m4a",
+    "root": 45.002
+   },
+   {
+    "file": "bassoon_46.m4a",
+    "root": 46.004
+   },
+   {
+    "file": "bassoon_48.m4a",
+    "root": 48.0
+   },
+   {
+    "file": "bassoon_55.m4a",
+    "root": 55.007
+   },
+   {
+    "file": "bassoon_60.m4a",
+    "root": 60.0
+   },
+   {
+    "file": "bassoon_63.m4a",
+    "root": 63.008
+   },
+   {
+    "file": "bassoon_68.m4a",
+    "root": 68.001
+   },
+   {
+    "file": "bassoon_69.m4a",
+    "root": 68.997
+   },
+   {
+    "file": "bassoon_72.m4a",
+    "root": 72.004
+   },
+   {
+    "file": "bassoon_75.m4a",
+    "root": 75.004
+   }
+  ],
+  "churchorgan": [
+   {
+    "file": "churchorgan_36.m4a",
+    "root": 36.026
+   },
+   {
+    "file": "churchorgan_39.m4a",
+    "root": 39.058
+   },
+   {
+    "file": "churchorgan_42.m4a",
+    "root": 42.017
+   },
+   {
+    "file": "churchorgan_45.m4a",
+    "root": 45.009
+   },
+   {
+    "file": "churchorgan_48.m4a",
+    "root": 48.022
+   },
+   {
+    "file": "churchorgan_51.m4a",
+    "root": 51.012
+   },
+   {
+    "file": "churchorgan_54.m4a",
+    "root": 54.013
+   },
+   {
+    "file": "churchorgan_57.m4a",
+    "root": 56.995
+   },
+   {
+    "file": "churchorgan_60.m4a",
+    "root": 59.994
+   },
+   {
+    "file": "churchorgan_63.m4a",
+    "root": 62.977
+   },
+   {
+    "file": "churchorgan_66.m4a",
+    "root": 65.99
+   },
+   {
+    "file": "churchorgan_69.m4a",
+    "root": 68.989
+   },
+   {
+    "file": "churchorgan_72.m4a",
+    "root": 71.988
+   },
+   {
+    "file": "churchorgan_75.m4a",
+    "root": 74.974
+   },
+   {
+    "file": "churchorgan_78.m4a",
+    "root": 78.001
+   },
+   {
+    "file": "churchorgan_81.m4a",
+    "root": 80.985
+   },
+   {
+    "file": "churchorgan_84.m4a",
+    "root": 84.0
+   },
+   {
+    "file": "churchorgan_87.m4a",
+    "root": 86.981
+   },
+   {
+    "file": "churchorgan_90.m4a",
+    "root": 90.004
+   },
+   {
+    "file": "churchorgan_93.m4a",
+    "root": 92.987
+   },
+   {
+    "file": "churchorgan_96.m4a",
+    "root": 95.951
+   }
+  ],
+  "clarinet": [
+   {
+    "file": "clarinet_50.m4a",
+    "root": 50.009
+   },
+   {
+    "file": "clarinet_53.m4a",
+    "root": 52.988
+   },
+   {
+    "file": "clarinet_58.m4a",
+    "root": 57.996
+   },
+   {
+    "file": "clarinet_62.m4a",
+    "root": 61.987
+   },
+   {
+    "file": "clarinet_65.m4a",
+    "root": 64.992
+   },
+   {
+    "file": "clarinet_70.m4a",
+    "root": 70.002
+   },
+   {
+    "file": "clarinet_74.m4a",
+    "root": 73.996
+   },
+   {
+    "file": "clarinet_77.m4a",
+    "root": 76.996
+   },
+   {
+    "file": "clarinet_82.m4a",
+    "root": 81.995
+   },
+   {
+    "file": "clarinet_86.m4a",
+    "root": 86.006
+   },
+   {
+    "file": "clarinet_90.m4a",
+    "root": 90.0
+   }
+  ],
+  "flute": [
+   {
+    "file": "flute_60.m4a",
+    "root": 60.008
+   },
+   {
+    "file": "flute_64.m4a",
+    "root": 64.018
+   },
+   {
+    "file": "flute_69.m4a",
+    "root": 69.037
+   },
+   {
+    "file": "flute_72.m4a",
+    "root": 72.033
+   },
+   {
+    "file": "flute_76.m4a",
+    "root": 76.023
+   },
+   {
+    "file": "flute_81.m4a",
+    "root": 81.036
+   },
+   {
+    "file": "flute_84.m4a",
+    "root": 84.006
+   },
+   {
+    "file": "flute_88.m4a",
+    "root": 87.971
+   },
+   {
+    "file": "flute_93.m4a",
+    "root": 92.996
+   },
+   {
+    "file": "flute_96.m4a",
+    "root": 96.022
+   }
+  ],
+  "fmpiano": [
+   {
+    "file": "fmpiano_24.m4a",
+    "root": 24.0
+   },
+   {
+    "file": "fmpiano_30.m4a",
+    "root": 30.0
+   },
+   {
+    "file": "fmpiano_36.m4a",
+    "root": 36.0
+   },
+   {
+    "file": "fmpiano_42.m4a",
+    "root": 42.0
+   },
+   {
+    "file": "fmpiano_48.m4a",
+    "root": 48.0
+   },
+   {
+    "file": "fmpiano_54.m4a",
+    "root": 54.0
+   },
+   {
+    "file": "fmpiano_60.m4a",
+    "root": 60.0
+   },
+   {
+    "file": "fmpiano_66.m4a",
+    "root": 66.0
+   },
+   {
+    "file": "fmpiano_72.m4a",
+    "root": 72.0
+   },
+   {
+    "file": "fmpiano_78.m4a",
+    "root": 78.0
+   },
+   {
+    "file": "fmpiano_84.m4a",
+    "root": 84.0
+   },
+   {
+    "file": "fmpiano_90.m4a",
+    "root": 90.0
+   },
+   {
+    "file": "fmpiano_96.m4a",
+    "root": 96.0
+   }
+  ],
+  "grand": [
+   {
+    "file": "grand_21_2.m4a",
+    "layer": 0.35,
+    "loudness": -23.6,
+    "root": 21.0
+   },
+   {
+    "core": true,
+    "file": "grand_21_4.m4a",
+    "layer": 0.5,
+    "loudness": -22.5,
+    "root": 21.0
+   },
+   {
+    "file": "grand_21_6.m4a",
+    "layer": 0.65,
+    "loudness": -21.0,
+    "root": 21.0
+   },
+   {
+    "file": "grand_21_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.4,
+    "root": 21.0
+   },
+   {
+    "core": true,
+    "file": "grand_21_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.2,
+    "root": 21.0
+   },
+   {
+    "file": "grand_21_11.m4a",
+    "layer": 0.93,
+    "loudness": -19.4,
+    "root": 21.0
+   },
+   {
+    "file": "grand_21_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.0,
+    "root": 21.0
+   },
+   {
+    "core": true,
+    "file": "grand_21_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.2,
+    "root": 21.0
+   },
+   {
+    "file": "grand_24_2.m4a",
+    "layer": 0.35,
+    "loudness": -21.5,
+    "root": 24.0
+   },
+   {
+    "core": true,
+    "file": "grand_24_4.m4a",
+    "layer": 0.5,
+    "loudness": -20.7,
+    "root": 24.0
+   },
+   {
+    "file": "grand_24_6.m4a",
+    "layer": 0.65,
+    "loudness": -20.6,
+    "root": 24.0
+   },
+   {
+    "file": "grand_24_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.7,
+    "root": 24.0
+   },
+   {
+    "core": true,
+    "file": "grand_24_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.3,
+    "root": 24.0
+   },
+   {
+    "file": "grand_24_11.m4a",
+    "layer": 0.93,
+    "loudness": -20.3,
+    "root": 24.0
+   },
+   {
+    "file": "grand_24_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.6,
+    "root": 24.0
+   },
+   {
+    "core": true,
+    "file": "grand_24_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.2,
+    "root": 24.0
+   },
+   {
+    "file": "grand_27_2.m4a",
+    "layer": 0.35,
+    "loudness": -20.6,
+    "root": 27.0
+   },
+   {
+    "core": true,
+    "file": "grand_27_4.m4a",
+    "layer": 0.5,
+    "loudness": -21.0,
+    "root": 27.0
+   },
+   {
+    "file": "grand_27_6.m4a",
+    "layer": 0.65,
+    "loudness": -20.5,
+    "root": 27.0
+   },
+   {
+    "file": "grand_27_8.m4a",
+    "layer": 0.8,
+    "loudness": -19.4,
+    "root": 27.0
+   },
+   {
+    "core": true,
+    "file": "grand_27_9.m4a",
+    "layer": 0.88,
+    "loudness": -18.7,
+    "root": 27.0
+   },
+   {
+    "file": "grand_27_11.m4a",
+    "layer": 0.93,
+    "loudness": -19.0,
+    "root": 27.0
+   },
+   {
+    "file": "grand_27_13.m4a",
+    "layer": 0.98,
+    "loudness": -18.5,
+    "root": 27.0
+   },
+   {
+    "core": true,
+    "file": "grand_27_14.m4a",
+    "layer": 1.0,
+    "loudness": -18.2,
+    "root": 27.0
+   },
+   {
+    "file": "grand_30_2.m4a",
+    "layer": 0.35,
+    "loudness": -22.8,
+    "root": 30.0
+   },
+   {
+    "core": true,
+    "file": "grand_30_4.m4a",
+    "layer": 0.5,
+    "loudness": -21.1,
+    "root": 30.0
+   },
+   {
+    "file": "grand_30_6.m4a",
+    "layer": 0.65,
+    "loudness": -20.1,
+    "root": 30.0
+   },
+   {
+    "file": "grand_30_8.m4a",
+    "layer": 0.8,
+    "loudness": -19.4,
+    "root": 30.0
+   },
+   {
+    "core": true,
+    "file": "grand_30_9.m4a",
+    "layer": 0.88,
+    "loudness": -19.4,
+    "root": 30.0
+   },
+   {
+    "file": "grand_30_11.m4a",
+    "layer": 0.93,
+    "loudness": -19.6,
+    "root": 30.0
+   },
+   {
+    "file": "grand_30_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.0,
+    "root": 30.0
+   },
+   {
+    "core": true,
+    "file": "grand_30_14.m4a",
+    "layer": 1.0,
+    "loudness": -18.4,
+    "root": 30.0
+   },
+   {
+    "file": "grand_33_2.m4a",
+    "layer": 0.35,
+    "loudness": -23.3,
+    "root": 33.0
+   },
+   {
+    "core": true,
+    "file": "grand_33_4.m4a",
+    "layer": 0.5,
+    "loudness": -21.1,
+    "root": 33.0
+   },
+   {
+    "file": "grand_33_6.m4a",
+    "layer": 0.65,
+    "loudness": -19.7,
+    "root": 33.0
+   },
+   {
+    "file": "grand_33_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.2,
+    "root": 33.0
+   },
+   {
+    "core": true,
+    "file": "grand_33_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.3,
+    "root": 33.0
+   },
+   {
+    "file": "grand_33_11.m4a",
+    "layer": 0.93,
+    "loudness": -19.7,
+    "root": 33.0
+   },
+   {
+    "file": "grand_33_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.0,
+    "root": 33.0
+   },
+   {
+    "core": true,
+    "file": "grand_33_14.m4a",
+    "layer": 1.0,
+    "loudness": -18.4,
+    "root": 33.0
+   },
+   {
+    "file": "grand_36_2.m4a",
+    "layer": 0.35,
+    "loudness": -23.5,
+    "root": 36.0
+   },
+   {
+    "core": true,
+    "file": "grand_36_4.m4a",
+    "layer": 0.5,
+    "loudness": -22.0,
+    "root": 36.0
+   },
+   {
+    "file": "grand_36_6.m4a",
+    "layer": 0.65,
+    "loudness": -21.2,
+    "root": 36.0
+   },
+   {
+    "file": "grand_36_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.9,
+    "root": 36.0
+   },
+   {
+    "core": true,
+    "file": "grand_36_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.6,
+    "root": 36.0
+   },
+   {
+    "file": "grand_36_11.m4a",
+    "layer": 0.93,
+    "loudness": -19.8,
+    "root": 36.0
+   },
+   {
+    "file": "grand_36_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.1,
+    "root": 36.0
+   },
+   {
+    "core": true,
+    "file": "grand_36_14.m4a",
+    "layer": 1.0,
+    "loudness": -18.8,
+    "root": 36.0
+   },
+   {
+    "file": "grand_39_2.m4a",
+    "layer": 0.35,
+    "loudness": -21.9,
+    "root": 39.0
+   },
+   {
+    "core": true,
+    "file": "grand_39_4.m4a",
+    "layer": 0.5,
+    "loudness": -20.1,
+    "root": 39.0
+   },
+   {
+    "file": "grand_39_6.m4a",
+    "layer": 0.65,
+    "loudness": -19.6,
+    "root": 39.0
+   },
+   {
+    "file": "grand_39_8.m4a",
+    "layer": 0.8,
+    "loudness": -19.6,
+    "root": 39.0
+   },
+   {
+    "core": true,
+    "file": "grand_39_9.m4a",
+    "layer": 0.88,
+    "loudness": -19.4,
+    "root": 39.0
+   },
+   {
+    "file": "grand_39_11.m4a",
+    "layer": 0.93,
+    "loudness": -19.6,
+    "root": 39.0
+   },
+   {
+    "file": "grand_39_13.m4a",
+    "layer": 0.98,
+    "loudness": -18.7,
+    "root": 39.0
+   },
+   {
+    "core": true,
+    "file": "grand_39_14.m4a",
+    "layer": 1.0,
+    "loudness": -18.0,
+    "root": 39.0
+   },
+   {
+    "file": "grand_42_2.m4a",
+    "layer": 0.35,
+    "loudness": -22.2,
+    "root": 42.0
+   },
+   {
+    "core": true,
+    "file": "grand_42_4.m4a",
+    "layer": 0.5,
+    "loudness": -20.5,
+    "root": 42.0
+   },
+   {
+    "file": "grand_42_6.m4a",
+    "layer": 0.65,
+    "loudness": -19.4,
+    "root": 42.0
+   },
+   {
+    "file": "grand_42_8.m4a",
+    "layer": 0.8,
+    "loudness": -18.9,
+    "root": 42.0
+   },
+   {
+    "core": true,
+    "file": "grand_42_9.m4a",
+    "layer": 0.88,
+    "loudness": -18.9,
+    "root": 42.0
+   },
+   {
+    "file": "grand_42_11.m4a",
+    "layer": 0.93,
+    "loudness": -18.3,
+    "root": 42.0
+   },
+   {
+    "file": "grand_42_13.m4a",
+    "layer": 0.98,
+    "loudness": -17.7,
+    "root": 42.0
+   },
+   {
+    "core": true,
+    "file": "grand_42_14.m4a",
+    "layer": 1.0,
+    "loudness": -17.3,
+    "root": 42.0
+   },
+   {
+    "file": "grand_45_2.m4a",
+    "layer": 0.35,
+    "loudness": -23.8,
+    "root": 45.0
+   },
+   {
+    "core": true,
+    "file": "grand_45_4.m4a",
+    "layer": 0.5,
+    "loudness": -22.7,
+    "root": 45.0
+   },
+   {
+    "file": "grand_45_6.m4a",
+    "layer": 0.65,
+    "loudness": -22.1,
+    "root": 45.0
+   },
+   {
+    "file": "grand_45_8.m4a",
+    "layer": 0.8,
+    "loudness": -22.1,
+    "root": 45.0
+   },
+   {
+    "core": true,
+    "file": "grand_45_9.m4a",
+    "layer": 0.88,
+    "loudness": -21.6,
+    "root": 45.0
+   },
+   {
+    "file": "grand_45_11.m4a",
+    "layer": 0.93,
+    "loudness": -20.7,
+    "root": 45.0
+   },
+   {
+    "file": "grand_45_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.1,
+    "root": 45.0
+   },
+   {
+    "core": true,
+    "file": "grand_45_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.0,
+    "root": 45.0
+   },
+   {
+    "file": "grand_48_2.m4a",
+    "layer": 0.35,
+    "loudness": -24.2,
+    "root": 48.0
+   },
+   {
+    "core": true,
+    "file": "grand_48_4.m4a",
+    "layer": 0.5,
+    "loudness": -22.5,
+    "root": 48.0
+   },
+   {
+    "file": "grand_48_6.m4a",
+    "layer": 0.65,
+    "loudness": -22.3,
+    "root": 48.0
+   },
+   {
+    "file": "grand_48_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.9,
+    "root": 48.0
+   },
+   {
+    "core": true,
+    "file": "grand_48_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.6,
+    "root": 48.0
+   },
+   {
+    "file": "grand_48_11.m4a",
+    "layer": 0.93,
+    "loudness": -20.6,
+    "root": 48.0
+   },
+   {
+    "file": "grand_48_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.9,
+    "root": 48.0
+   },
+   {
+    "core": true,
+    "file": "grand_48_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.3,
+    "root": 48.0
+   },
+   {
+    "file": "grand_51_2.m4a",
+    "layer": 0.35,
+    "loudness": -23.7,
+    "root": 51.0
+   },
+   {
+    "core": true,
+    "file": "grand_51_4.m4a",
+    "layer": 0.5,
+    "loudness": -21.0,
+    "root": 51.0
+   },
+   {
+    "file": "grand_51_6.m4a",
+    "layer": 0.65,
+    "loudness": -20.7,
+    "root": 51.0
+   },
+   {
+    "file": "grand_51_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.9,
+    "root": 51.0
+   },
+   {
+    "core": true,
+    "file": "grand_51_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.4,
+    "root": 51.0
+   },
+   {
+    "file": "grand_51_11.m4a",
+    "layer": 0.93,
+    "loudness": -20.4,
+    "root": 51.0
+   },
+   {
+    "file": "grand_51_13.m4a",
+    "layer": 0.98,
+    "loudness": -19.6,
+    "root": 51.0
+   },
+   {
+    "core": true,
+    "file": "grand_51_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.3,
+    "root": 51.0
+   },
+   {
+    "file": "grand_54_2.m4a",
+    "layer": 0.35,
+    "loudness": -26.8,
+    "root": 54.0
+   },
+   {
+    "core": true,
+    "file": "grand_54_4.m4a",
+    "layer": 0.5,
+    "loudness": -25.2,
+    "root": 54.0
+   },
+   {
+    "file": "grand_54_6.m4a",
+    "layer": 0.65,
+    "loudness": -23.3,
+    "root": 54.0
+   },
+   {
+    "file": "grand_54_8.m4a",
+    "layer": 0.8,
+    "loudness": -22.7,
+    "root": 54.0
+   },
+   {
+    "core": true,
+    "file": "grand_54_9.m4a",
+    "layer": 0.88,
+    "loudness": -22.6,
+    "root": 54.0
+   },
+   {
+    "file": "grand_54_11.m4a",
+    "layer": 0.93,
+    "loudness": -21.9,
+    "root": 54.0
+   },
+   {
+    "file": "grand_54_13.m4a",
+    "layer": 0.98,
+    "loudness": -21.4,
+    "root": 54.0
+   },
+   {
+    "core": true,
+    "file": "grand_54_14.m4a",
+    "layer": 1.0,
+    "loudness": -21.0,
+    "root": 54.0
+   },
+   {
+    "file": "grand_57_2.m4a",
+    "layer": 0.35,
+    "loudness": -30.7,
+    "root": 57.0
+   },
+   {
+    "core": true,
+    "file": "grand_57_4.m4a",
+    "layer": 0.5,
+    "loudness": -26.7,
+    "root": 57.0
+   },
+   {
+    "file": "grand_57_6.m4a",
+    "layer": 0.65,
+    "loudness": -24.9,
+    "root": 57.0
+   },
+   {
+    "file": "grand_57_8.m4a",
+    "layer": 0.8,
+    "loudness": -24.5,
+    "root": 57.0
+   },
+   {
+    "core": true,
+    "file": "grand_57_9.m4a",
+    "layer": 0.88,
+    "loudness": -23.7,
+    "root": 57.0
+   },
+   {
+    "file": "grand_57_11.m4a",
+    "layer": 0.93,
+    "loudness": -21.8,
+    "root": 57.0
+   },
+   {
+    "file": "grand_57_13.m4a",
+    "layer": 0.98,
+    "loudness": -21.0,
+    "root": 57.0
+   },
+   {
+    "core": true,
+    "file": "grand_57_14.m4a",
+    "layer": 1.0,
+    "loudness": -20.8,
+    "root": 57.0
+   },
+   {
+    "file": "grand_60_2.m4a",
+    "layer": 0.35,
+    "loudness": -24.0,
+    "root": 60.0
+   },
+   {
+    "core": true,
+    "file": "grand_60_4.m4a",
+    "layer": 0.5,
+    "loudness": -22.5,
+    "root": 60.0
+   },
+   {
+    "file": "grand_60_6.m4a",
+    "layer": 0.65,
+    "loudness": -21.4,
+    "root": 60.0
+   },
+   {
+    "file": "grand_60_8.m4a",
+    "layer": 0.8,
+    "loudness": -20.9,
+    "root": 60.0
+   },
+   {
+    "core": true,
+    "file": "grand_60_9.m4a",
+    "layer": 0.88,
+    "loudness": -20.5,
+    "root": 60.0
+   },
+   {
+    "file": "grand_60_11.m4a",
+    "layer": 0.93,
+    "loudness": -18.3,
+    "root": 60.0
+   },
+   {
+    "file": "grand_60_13.m4a",
+    "layer": 0.98,
+    "loudness": -18.0,
+    "root": 60.0
+   },
+   {
+    "core": true,
+    "file": "grand_60_14.m4a",
+    "layer": 1.0,
+    "loudness": -16.5,
+    "root": 60.0
+   },
+   {
+    "file": "grand_63_2.m4a",
+    "layer": 0.35,
+    "loudness": -27.5,
+    "root": 63.0
+   },
+   {
+    "core": true,
+    "file": "grand_63_4.m4a",
+    "layer": 0.5,
+    "loudness": -25.9,
+    "root": 63.0
+   },
+   {
+    "file": "grand_63_6.m4a",
+    "layer": 0.65,
+    "loudness": -24.7,
+    "root": 63.0
+   },
+   {
+    "file": "grand_63_8.m4a",
+    "layer": 0.8,
+    "loudness": -23.5,
+    "root": 63.0
+   },
+   {
+    "core": true,
+    "file": "grand_63_9.m4a",
+    "layer": 0.88,
+    "loudness": -23.0,
+    "root": 63.0
+   },
+   {
+    "file": "grand_63_11.m4a",
+    "layer": 0.93,
+    "loudness": -22.8,
+    "root": 63.0
+   },
+   {
+    "file": "grand_63_13.m4a",
+    "layer": 0.98,
+    "loudness": -22.4,
+    "root": 63.0
+   },
+   {
+    "core": true,
+    "file": "grand_63_14.m4a",
+    "layer": 1.0,
+    "loudness": -21.3,
+    "root": 63.0
+   },
+   {
+    "file": "grand_66_2.m4a",
+    "layer": 0.35,
+    "loudness": -28.9,
+    "root": 66.0
+   },
+   {
+    "core": true,
+    "file": "grand_66_4.m4a",
+    "layer": 0.5,
+    "loudness": -25.1,
+    "root": 66.0
+   },
+   {
+    "file": "grand_66_6.m4a",
+    "layer": 0.65,
+    "loudness": -23.6,
+    "root": 66.0
+   },
+   {
+    "file": "grand_66_8.m4a",
+    "layer": 0.8,
+    "loudness": -23.2,
+    "root": 66.0
+   },
+   {
+    "core": true,
+    "file": "grand_66_9.m4a",
+    "layer": 0.88,
+    "loudness": -22.4,
+    "root": 66.0
+   },
+   {
+    "file": "grand_66_11.m4a",
+    "layer": 0.93,
+    "loudness": -21.6,
+    "root": 66.0
+   },
+   {
+    "file": "grand_66_13.m4a",
+    "layer": 0.98,
+    "loudness": -20.6,
+    "root": 66.0
+   },
+   {
+    "core": true,
+    "file": "grand_66_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.7,
+    "root": 66.0
+   },
+   {
+    "file": "grand_69_2.m4a",
+    "layer": 0.35,
+    "loudness": -27.7,
+    "root": 69.0
+   },
+   {
+    "core": true,
+    "file": "grand_69_4.m4a",
+    "layer": 0.5,
+    "loudness": -25.8,
+    "root": 69.0
+   },
+   {
+    "file": "grand_69_6.m4a",
+    "layer": 0.65,
+    "loudness": -23.0,
+    "root": 69.0
+   },
+   {
+    "file": "grand_69_8.m4a",
+    "layer": 0.8,
+    "loudness": -22.8,
+    "root": 69.0
+   },
+   {
+    "core": true,
+    "file": "grand_69_9.m4a",
+    "layer": 0.88,
+    "loudness": -22.4,
+    "root": 69.0
+   },
+   {
+    "file": "grand_69_11.m4a",
+    "layer": 0.93,
+    "loudness": -21.3,
+    "root": 69.0
+   },
+   {
+    "file": "grand_69_13.m4a",
+    "layer": 0.98,
+    "loudness": -20.9,
+    "root": 69.0
+   },
+   {
+    "core": true,
+    "file": "grand_69_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.8,
+    "root": 69.0
+   },
+   {
+    "file": "grand_72_2.m4a",
+    "layer": 0.35,
+    "loudness": -27.1,
+    "root": 72.0
+   },
+   {
+    "core": true,
+    "file": "grand_72_4.m4a",
+    "layer": 0.5,
+    "loudness": -24.5,
+    "root": 72.0
+   },
+   {
+    "file": "grand_72_6.m4a",
+    "layer": 0.65,
+    "loudness": -23.4,
+    "root": 72.0
+   },
+   {
+    "file": "grand_72_8.m4a",
+    "layer": 0.8,
+    "loudness": -23.4,
+    "root": 72.0
+   },
+   {
+    "core": true,
+    "file": "grand_72_9.m4a",
+    "layer": 0.88,
+    "loudness": -22.7,
+    "root": 72.0
+   },
+   {
+    "file": "grand_72_11.m4a",
+    "layer": 0.93,
+    "loudness": -21.5,
+    "root": 72.0
+   },
+   {
+    "file": "grand_72_13.m4a",
+    "layer": 0.98,
+    "loudness": -20.0,
+    "root": 72.0
+   },
+   {
+    "core": true,
+    "file": "grand_72_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.0,
+    "root": 72.0
+   },
+   {
+    "file": "grand_75_2.m4a",
+    "layer": 0.35,
+    "loudness": -28.0,
+    "root": 75.0
+   },
+   {
+    "core": true,
+    "file": "grand_75_4.m4a",
+    "layer": 0.5,
+    "loudness": -26.4,
+    "root": 75.0
+   },
+   {
+    "file": "grand_75_6.m4a",
+    "layer": 0.65,
+    "loudness": -26.2,
+    "root": 75.0
+   },
+   {
+    "file": "grand_75_8.m4a",
+    "layer": 0.8,
+    "loudness": -25.7,
+    "root": 75.0
+   },
+   {
+    "core": true,
+    "file": "grand_75_9.m4a",
+    "layer": 0.88,
+    "loudness": -25.1,
+    "root": 75.0
+   },
+   {
+    "file": "grand_75_11.m4a",
+    "layer": 0.93,
+    "loudness": -23.6,
+    "root": 75.0
+   },
+   {
+    "file": "grand_75_13.m4a",
+    "layer": 0.98,
+    "loudness": -21.7,
+    "root": 75.0
+   },
+   {
+    "core": true,
+    "file": "grand_75_14.m4a",
+    "layer": 1.0,
+    "loudness": -20.3,
+    "root": 75.0
+   },
+   {
+    "file": "grand_78_2.m4a",
+    "layer": 0.35,
+    "loudness": -27.4,
+    "root": 78.0
+   },
+   {
+    "core": true,
+    "file": "grand_78_4.m4a",
+    "layer": 0.5,
+    "loudness": -24.8,
+    "root": 78.0
+   },
+   {
+    "file": "grand_78_6.m4a",
+    "layer": 0.65,
+    "loudness": -23.7,
+    "root": 78.0
+   },
+   {
+    "file": "grand_78_8.m4a",
+    "layer": 0.8,
+    "loudness": -23.2,
+    "root": 78.0
+   },
+   {
+    "core": true,
+    "file": "grand_78_9.m4a",
+    "layer": 0.88,
+    "loudness": -23.1,
+    "root": 78.0
+   },
+   {
+    "file": "grand_78_11.m4a",
+    "layer": 0.93,
+    "loudness": -21.4,
+    "root": 78.0
+   },
+   {
+    "file": "grand_78_13.m4a",
+    "layer": 0.98,
+    "loudness": -20.1,
+    "root": 78.0
+   },
+   {
+    "core": true,
+    "file": "grand_78_14.m4a",
+    "layer": 1.0,
+    "loudness": -19.8,
+    "root": 78.0
+   },
+   {
+    "file": "grand_81_2.m4a",
+    "layer": 0.35,
+    "loudness": -36.2,
+    "root": 81.0
+   },
+   {
+    "core": true,
+    "file": "grand_81_4.m4a",
+    "layer": 0.5,
+    "loudness": -31.1,
+    "root": 81.0
+   },
+   {
+    "file": "grand_81_6.m4a",
+    "layer": 0.65,
+    "loudness": -29.3,
+    "root": 81.0
+   },
+   {
+    "file": "grand_81_8.m4a",
+    "layer": 0.8,
+    "loudness": -27.4,
+    "root": 81.0
+   },
+   {
+    "core": true,
+    "file": "grand_81_9.m4a",
+    "layer": 0.88,
+    "loudness": -27.1,
+    "root": 81.0
+   },
+   {
+    "file": "grand_81_11.m4a",
+    "layer": 0.93,
+    "loudness": -25.9,
+    "root": 81.0
+   },
+   {
+    "file": "grand_81_13.m4a",
+    "layer": 0.98,
+    "loudness": -24.5,
+    "root": 81.0
+   },
+   {
+    "core": true,
+    "file": "grand_81_14.m4a",
+    "layer": 1.0,
+    "loudness": -23.9,
+    "root": 81.0
+   },
+   {
+    "file": "grand_84_2.m4a",
+    "layer": 0.35,
+    "loudness": -33.0,
+    "root": 84.0
+   },
+   {
+    "core": true,
+    "file": "grand_84_4.m4a",
+    "layer": 0.5,
+    "loudness": -33.0,
+    "root": 84.0
+   },
+   {
+    "file": "grand_84_6.m4a",
+    "layer": 0.65,
+    "loudness": -31.4,
+    "root": 84.0
+   },
+   {
+    "file": "grand_84_8.m4a",
+    "layer": 0.8,
+    "loudness": -30.0,
+    "root": 84.0
+   },
+   {
+    "core": true,
+    "file": "grand_84_9.m4a",
+    "layer": 0.88,
+    "loudness": -26.4,
+    "root": 84.0
+   },
+   {
+    "file": "grand_84_11.m4a",
+    "layer": 0.93,
+    "loudness": -24.8,
+    "root": 84.0
+   },
+   {
+    "file": "grand_84_13.m4a",
+    "layer": 0.98,
+    "loudness": -24.9,
+    "root": 84.0
+   },
+   {
+    "core": true,
+    "file": "grand_84_14.m4a",
+    "layer": 1.0,
+    "loudness": -24.1,
+    "root": 84.0
+   },
+   {
+    "file": "grand_87_2.m4a",
+    "layer": 0.35,
+    "loudness": -36.2,
+    "root": 87.0
+   },
+   {
+    "core": true,
+    "file": "grand_87_4.m4a",
+    "layer": 0.5,
+    "loudness": -30.3,
+    "root": 87.0
+   },
+   {
+    "file": "grand_87_6.m4a",
+    "layer": 0.65,
+    "loudness": -26.2,
+    "root": 87.0
+   },
+   {
+    "file": "grand_87_8.m4a",
+    "layer": 0.8,
+    "loudness": -25.1,
+    "root": 87.0
+   },
+   {
+    "core": true,
+    "file": "grand_87_9.m4a",
+    "layer": 0.88,
+    "loudness": -24.9,
+    "root": 87.0
+   },
+   {
+    "file": "grand_87_11.m4a",
+    "layer": 0.93,
+    "loudness": -23.9,
+    "root": 87.0
+   },
+   {
+    "file": "grand_87_13.m4a",
+    "layer": 0.98,
+    "loudness": -22.7,
+    "root": 87.0
+   },
+   {
+    "core": true,
+    "file": "grand_87_14.m4a",
+    "layer": 1.0,
+    "loudness": -21.8,
+    "root": 87.0
+   },
+   {
+    "file": "grand_90_2.m4a",
+    "layer": 0.35,
+    "loudness": -36.3,
+    "root": 90.0
+   },
+   {
+    "core": true,
+    "file": "grand_90_4.m4a",
+    "layer": 0.5,
+    "loudness": -34.4,
+    "root": 90.0
+   },
+   {
+    "file": "grand_90_6.m4a",
+    "layer": 0.65,
+    "loudness": -31.9,
+    "root": 90.0
+   },
+   {
+    "file": "grand_90_8.m4a",
+    "layer": 0.8,
+    "loudness": -30.7,
+    "root": 90.0
+   },
+   {
+    "core": true,
+    "file": "grand_90_9.m4a",
+    "layer": 0.88,
+    "loudness": -29.8,
+    "root": 90.0
+   },
+   {
+    "file": "grand_90_11.m4a",
+    "layer": 0.93,
+    "loudness": -28.2,
+    "root": 90.0
+   },
+   {
+    "file": "grand_90_13.m4a",
+    "layer": 0.98,
+    "loudness": -27.0,
+    "root": 90.0
+   },
+   {
+    "core": true,
+    "file": "grand_90_14.m4a",
+    "layer": 1.0,
+    "loudness": -25.9,
+    "root": 90.0
+   },
+   {
+    "file": "grand_93_2.m4a",
+    "layer": 0.35,
+    "loudness": -35.7,
+    "root": 93.0
+   },
+   {
+    "core": true,
+    "file": "grand_93_4.m4a",
+    "layer": 0.5,
+    "loudness": -33.7,
+    "root": 93.0
+   },
+   {
+    "file": "grand_93_6.m4a",
+    "layer": 0.65,
+    "loudness": -33.1,
+    "root": 93.0
+   },
+   {
+    "file": "grand_93_8.m4a",
+    "layer": 0.8,
+    "loudness": -31.1,
+    "root": 93.0
+   },
+   {
+    "core": true,
+    "file": "grand_93_9.m4a",
+    "layer": 0.88,
+    "loudness": -29.8,
+    "root": 93.0
+   },
+   {
+    "file": "grand_93_11.m4a",
+    "layer": 0.93,
+    "loudness": -27.9,
+    "root": 93.0
+   },
+   {
+    "file": "grand_93_13.m4a",
+    "layer": 0.98,
+    "loudness": -25.7,
+    "root": 93.0
+   },
+   {
+    "core": true,
+    "file": "grand_93_14.m4a",
+    "layer": 1.0,
+    "loudness": -24.8,
+    "root": 93.0
+   },
+   {
+    "file": "grand_96_2.m4a",
+    "layer": 0.35,
+    "loudness": -44.0,
+    "root": 96.0
+   },
+   {
+    "core": true,
+    "file": "grand_96_4.m4a",
+    "layer": 0.5,
+    "loudness": -37.6,
+    "root": 96.0
+   },
+   {
+    "file": "grand_96_6.m4a",
+    "layer": 0.65,
+    "loudness": -34.5,
+    "root": 96.0
+   },
+   {
+    "file": "grand_96_8.m4a",
+    "layer": 0.8,
+    "loudness": -32.5,
+    "root": 96.0
+   },
+   {
+    "core": true,
+    "file": "grand_96_9.m4a",
+    "layer": 0.88,
+    "loudness": -32.4,
+    "root": 96.0
+   },
+   {
+    "file": "grand_96_11.m4a",
+    "layer": 0.93,
+    "loudness": -29.9,
+    "root": 96.0
+   },
+   {
+    "file": "grand_96_13.m4a",
+    "layer": 0.98,
+    "loudness": -26.8,
+    "root": 96.0
+   },
+   {
+    "core": true,
+    "file": "grand_96_14.m4a",
+    "layer": 1.0,
+    "loudness": -26.0,
+    "root": 96.0
+   },
+   {
+    "file": "grand_99_2.m4a",
+    "layer": 0.35,
+    "loudness": -42.8,
+    "root": 99.0
+   },
+   {
+    "core": true,
+    "file": "grand_99_4.m4a",
+    "layer": 0.5,
+    "loudness": -42.7,
+    "root": 99.0
+   },
+   {
+    "file": "grand_99_6.m4a",
+    "layer": 0.65,
+    "loudness": -40.4,
+    "root": 99.0
+   },
+   {
+    "file": "grand_99_8.m4a",
+    "layer": 0.8,
+    "loudness": -36.4,
+    "root": 99.0
+   },
+   {
+    "core": true,
+    "file": "grand_99_9.m4a",
+    "layer": 0.88,
+    "loudness": -35.5,
+    "root": 99.0
+   },
+   {
+    "file": "grand_99_11.m4a",
+    "layer": 0.93,
+    "loudness": -33.1,
+    "root": 99.0
+   },
+   {
+    "file": "grand_99_13.m4a",
+    "layer": 0.98,
+    "loudness": -30.9,
+    "root": 99.0
+   },
+   {
+    "core": true,
+    "file": "grand_99_14.m4a",
+    "layer": 1.0,
+    "loudness": -29.5,
+    "root": 99.0
+   },
+   {
+    "file": "grand_102_2.m4a",
+    "layer": 0.35,
+    "loudness": -39.5,
+    "root": 102.0
+   },
+   {
+    "core": true,
+    "file": "grand_102_4.m4a",
+    "layer": 0.5,
+    "loudness": -38.3,
+    "root": 102.0
+   },
+   {
+    "file": "grand_102_6.m4a",
+    "layer": 0.65,
+    "loudness": -36.7,
+    "root": 102.0
+   },
+   {
+    "file": "grand_102_8.m4a",
+    "layer": 0.8,
+    "loudness": -36.1,
+    "root": 102.0
+   },
+   {
+    "core": true,
+    "file": "grand_102_9.m4a",
+    "layer": 0.88,
+    "loudness": -34.6,
+    "root": 102.0
+   },
+   {
+    "file": "grand_102_11.m4a",
+    "layer": 0.93,
+    "loudness": -33.5,
+    "root": 102.0
+   },
+   {
+    "file": "grand_102_13.m4a",
+    "layer": 0.98,
+    "loudness": -31.3,
+    "root": 102.0
+   },
+   {
+    "core": true,
+    "file": "grand_102_14.m4a",
+    "layer": 1.0,
+    "loudness": -31.3,
+    "root": 102.0
+   },
+   {
+    "file": "grand_105_2.m4a",
+    "layer": 0.35,
+    "loudness": -50.0,
+    "root": 105.0
+   },
+   {
+    "core": true,
+    "file": "grand_105_4.m4a",
+    "layer": 0.5,
+    "loudness": -44.3,
+    "root": 105.0
+   },
+   {
+    "file": "grand_105_6.m4a",
+    "layer": 0.65,
+    "loudness": -41.7,
+    "root": 105.0
+   },
+   {
+    "file": "grand_105_8.m4a",
+    "layer": 0.8,
+    "loudness": -39.7,
+    "root": 105.0
+   },
+   {
+    "core": true,
+    "file": "grand_105_9.m4a",
+    "layer": 0.88,
+    "loudness": -37.7,
+    "root": 105.0
+   },
+   {
+    "file": "grand_105_11.m4a",
+    "layer": 0.93,
+    "loudness": -35.1,
+    "root": 105.0
+   },
+   {
+    "file": "grand_105_13.m4a",
+    "layer": 0.98,
+    "loudness": -32.3,
+    "root": 105.0
+   },
+   {
+    "core": true,
+    "file": "grand_105_14.m4a",
+    "layer": 1.0,
+    "loudness": -31.1,
+    "root": 105.0
+   },
+   {
+    "file": "grand_108_2.m4a",
+    "layer": 0.35,
+    "loudness": -41.6,
+    "root": 108.0
+   },
+   {
+    "core": true,
+    "file": "grand_108_4.m4a",
+    "layer": 0.5,
+    "loudness": -40.2,
+    "root": 108.0
+   },
+   {
+    "file": "grand_108_6.m4a",
+    "layer": 0.65,
+    "loudness": -38.5,
+    "root": 108.0
+   },
+   {
+    "file": "grand_108_8.m4a",
+    "layer": 0.8,
+    "loudness": -37.6,
+    "root": 108.0
+   },
+   {
+    "core": true,
+    "file": "grand_108_9.m4a",
+    "layer": 0.88,
+    "loudness": -37.0,
+    "root": 108.0
+   },
+   {
+    "file": "grand_108_11.m4a",
+    "layer": 0.93,
+    "loudness": -35.9,
+    "root": 108.0
+   },
+   {
+    "file": "grand_108_13.m4a",
+    "layer": 0.98,
+    "loudness": -33.9,
+    "root": 108.0
+   },
+   {
+    "core": true,
+    "file": "grand_108_14.m4a",
+    "layer": 1.0,
+    "loudness": -32.3,
+    "root": 108.0
+   }
+  ],
+  "harp": [
+   {
+    "file": "harp_28.m4a",
+    "root": 27.749
+   },
+   {
+    "file": "harp_31.m4a",
+    "root": 30.753
+   },
+   {
+    "file": "harp_35.m4a",
+    "root": 34.834
+   },
+   {
+    "file": "harp_38.m4a",
+    "root": 37.944
+   },
+   {
+    "file": "harp_41.m4a",
+    "root": 40.921
+   },
+   {
+    "file": "harp_45.m4a",
+    "root": 44.948
+   },
+   {
+    "file": "harp_48.m4a",
+    "root": 47.977
+   },
+   {
+    "file": "harp_52.m4a",
+    "root": 51.951
+   },
+   {
+    "file": "harp_55.m4a",
+    "root": 54.933
+   },
+   {
+    "file": "harp_59.m4a",
+    "root": 58.883
+   },
+   {
+    "file": "harp_62.m4a",
+    "root": 61.908
+   },
+   {
+    "file": "harp_65.m4a",
+    "root": 65.152
+   },
+   {
+    "file": "harp_69.m4a",
+    "root": 68.866
+   },
+   {
+    "file": "harp_72.m4a",
+    "root": 71.891
+   },
+   {
+    "file": "harp_76.m4a",
+    "root": 75.932
+   },
+   {
+    "file": "harp_79.m4a",
+    "root": 78.948
+   },
+   {
+    "file": "harp_83.m4a",
+    "root": 82.912
+   },
+   {
+    "file": "harp_86.m4a",
+    "root": 85.918
+   },
+   {
+    "file": "harp_89.m4a",
+    "root": 88.927
+   },
+   {
+    "file": "harp_93.m4a",
+    "root": 93.0
+   },
+   {
+    "file": "harp_95.m4a",
+    "root": 95.0
+   },
+   {
+    "file": "harp_98.m4a",
+    "root": 97.942
+   },
+   {
+    "file": "harp_101.m4a",
+    "root": 101.037
+   }
+  ],
+  "harpsichord": [
+   {
+    "file": "harpsichord_26.m4a",
+    "root": 25.998
+   },
+   {
+    "file": "harpsichord_32.m4a",
+    "root": 31.977
+   },
+   {
+    "file": "harpsichord_34.m4a",
+    "root": 33.985
+   },
+   {
+    "file": "harpsichord_36.m4a",
+    "root": 36.009
+   },
+   {
+    "file": "harpsichord_38.m4a",
+    "root": 37.976
+   },
+   {
+    "file": "harpsichord_40.m4a",
+    "root": 39.985
+   },
+   {
+    "file": "harpsichord_42.m4a",
+    "root": 41.987
+   },
+   {
+    "file": "harpsichord_44.m4a",
+    "root": 43.972
+   },
+   {
+    "file": "harpsichord_46.m4a",
+    "root": 45.979
+   },
+   {
+    "file": "harpsichord_48.m4a",
+    "root": 47.985
+   },
+   {
+    "file": "harpsichord_50.m4a",
+    "root": 49.978
+   },
+   {
+    "file": "harpsichord_52.m4a",
+    "root": 51.981
+   },
+   {
+    "file": "harpsichord_54.m4a",
+    "root": 53.98
+   },
+   {
+    "file": "harpsichord_56.m4a",
+    "root": 56.013
+   },
+   {
+    "file": "harpsichord_58.m4a",
+    "root": 57.977
+   },
+   {
+    "file": "harpsichord_60.m4a",
+    "root": 59.987
+   },
+   {
+    "file": "harpsichord_62.m4a",
+    "root": 61.979
+   },
+   {
+    "file": "harpsichord_64.m4a",
+    "root": 63.994
+   },
+   {
+    "file": "harpsichord_66.m4a",
+    "root": 65.989
+   },
+   {
+    "file": "harpsichord_68.m4a",
+    "root": 67.987
+   },
+   {
+    "file": "harpsichord_70.m4a",
+    "root": 69.981
+   },
+   {
+    "file": "harpsichord_72.m4a",
+    "root": 71.974
+   },
+   {
+    "file": "harpsichord_74.m4a",
+    "root": 73.993
+   },
+   {
+    "file": "harpsichord_76.m4a",
+    "root": 75.988
+   },
+   {
+    "file": "harpsichord_78.m4a",
+    "root": 78.119
+   },
+   {
+    "file": "harpsichord_80.m4a",
+    "root": 79.989
+   },
+   {
+    "file": "harpsichord_82.m4a",
+    "root": 82.002
+   },
+   {
+    "file": "harpsichord_84.m4a",
+    "root": 83.99
+   }
+  ],
+  "horn": [
+   {
+    "file": "horn_33.m4a",
+    "root": 32.979
+   },
+   {
+    "file": "horn_36.m4a",
+    "root": 36.02
+   },
+   {
+    "file": "horn_39.m4a",
+    "root": 39.029
+   },
+   {
+    "file": "horn_43.m4a",
+    "root": 42.995
+   },
+   {
+    "file": "horn_46.m4a",
+    "root": 45.986
+   },
+   {
+    "file": "horn_50.m4a",
+    "root": 49.989
+   },
+   {
+    "file": "horn_53.m4a",
+    "root": 52.975
+   },
+   {
+    "file": "horn_57.m4a",
+    "root": 56.983
+   },
+   {
+    "file": "horn_60.m4a",
+    "root": 60.022
+   },
+   {
+    "file": "horn_74.m4a",
+    "root": 73.998
+   },
+   {
+    "file": "horn_77.m4a",
+    "root": 77.004
+   }
+  ],
+  "oboe": [
+   {
+    "file": "oboe_58.m4a",
+    "root": 57.987
+   },
+   {
+    "file": "oboe_62.m4a",
+    "root": 62.014
+   },
+   {
+    "file": "oboe_65.m4a",
+    "root": 65.025
+   },
+   {
+    "file": "oboe_70.m4a",
+    "root": 70.028
+   },
+   {
+    "file": "oboe_74.m4a",
+    "root": 74.032
+   },
+   {
+    "file": "oboe_77.m4a",
+    "root": 77.004
+   },
+   {
+    "file": "oboe_82.m4a",
+    "root": 81.996
+   },
+   {
+    "file": "oboe_86.m4a",
+    "root": 86.019
+   },
+   {
+    "file": "oboe_89.m4a",
+    "root": 88.968
+   }
+  ],
+  "orchestra": [
+   {
+    "file": "orchestra_36.m4a",
+    "root": 36.008
+   },
+   {
+    "file": "orchestra_40.m4a",
+    "root": 39.987
+   },
+   {
+    "file": "orchestra_43.m4a",
+    "root": 43.027
+   },
+   {
+    "file": "orchestra_47.m4a",
+    "root": 47.006
+   },
+   {
+    "file": "orchestra_50.m4a",
+    "root": 50.01
+   },
+   {
+    "file": "orchestra_53.m4a",
+    "root": 52.994
+   },
+   {
+    "file": "orchestra_55.m4a",
+    "root": 55.036
+   },
+   {
+    "file": "orchestra_59.m4a",
+    "root": 58.987
+   },
+   {
+    "file": "orchestra_62.m4a",
+    "root": 62.011
+   },
+   {
+    "file": "orchestra_65.m4a",
+    "root": 65.038
+   },
+   {
+    "file": "orchestra_69.m4a",
+    "root": 69.02
+   },
+   {
+    "file": "orchestra_72.m4a",
+    "root": 72.004
+   },
+   {
+    "file": "orchestra_76.m4a",
+    "root": 76.006
+   },
+   {
+    "file": "orchestra_79.m4a",
+    "root": 78.984
+   },
+   {
+    "file": "orchestra_83.m4a",
+    "root": 83.002
+   },
+   {
+    "file": "orchestra_86.m4a",
+    "root": 85.978
+   }
+  ],
+  "orchestrashort": [
+   {
+    "file": "orchestrashort_36.m4a",
+    "root": 36.059
+   },
+   {
+    "file": "orchestrashort_40.m4a",
+    "root": 40.031
+   },
+   {
+    "file": "orchestrashort_43.m4a",
+    "root": 42.998
+   },
+   {
+    "file": "orchestrashort_47.m4a",
+    "root": 47.022
+   },
+   {
+    "file": "orchestrashort_50.m4a",
+    "root": 49.998
+   },
+   {
+    "file": "orchestrashort_53.m4a",
+    "root": 53.07
+   },
+   {
+    "file": "orchestrashort_55.m4a",
+    "root": 55.01
+   },
+   {
+    "file": "orchestrashort_59.m4a",
+    "root": 59.021
+   },
+   {
+    "file": "orchestrashort_62.m4a",
+    "root": 62.017
+   },
+   {
+    "file": "orchestrashort_65.m4a",
+    "root": 65.014
+   },
+   {
+    "file": "orchestrashort_69.m4a",
+    "root": 69.019
+   },
+   {
+    "file": "orchestrashort_72.m4a",
+    "root": 72.057
+   },
+   {
+    "file": "orchestrashort_76.m4a",
+    "root": 76.004
+   },
+   {
+    "file": "orchestrashort_79.m4a",
+    "root": 79.021
+   },
+   {
+    "file": "orchestrashort_83.m4a",
+    "root": 83.011
+   },
+   {
+    "file": "orchestrashort_86.m4a",
+    "root": 86.034
+   }
+  ],
+  "synthbrass": [
+   {
+    "file": "synthbrass_24.m4a",
+    "root": 24.0
+   },
+   {
+    "file": "synthbrass_30.m4a",
+    "root": 30.0
+   },
+   {
+    "file": "synthbrass_36.m4a",
+    "root": 36.0
+   },
+   {
+    "file": "synthbrass_42.m4a",
+    "root": 42.0
+   },
+   {
+    "file": "synthbrass_48.m4a",
+    "root": 48.0
+   },
+   {
+    "file": "synthbrass_54.m4a",
+    "root": 54.0
+   },
+   {
+    "file": "synthbrass_60.m4a",
+    "root": 60.0
+   },
+   {
+    "file": "synthbrass_66.m4a",
+    "root": 66.0
+   },
+   {
+    "file": "synthbrass_72.m4a",
+    "root": 72.0
+   },
+   {
+    "file": "synthbrass_78.m4a",
+    "root": 78.0
+   },
+   {
+    "file": "synthbrass_84.m4a",
+    "root": 84.0
+   },
+   {
+    "file": "synthbrass_90.m4a",
+    "root": 90.0
+   },
+   {
+    "file": "synthbrass_96.m4a",
+    "root": 96.0
+   }
+  ],
+  "synthlead": [
+   {
+    "file": "synthlead_24.m4a",
+    "root": 24.0
+   },
+   {
+    "file": "synthlead_30.m4a",
+    "root": 30.0
+   },
+   {
+    "file": "synthlead_36.m4a",
+    "root": 36.0
+   },
+   {
+    "file": "synthlead_42.m4a",
+    "root": 42.0
+   },
+   {
+    "file": "synthlead_48.m4a",
+    "root": 48.0
+   },
+   {
+    "file": "synthlead_54.m4a",
+    "root": 54.0
+   },
+   {
+    "file": "synthlead_60.m4a",
+    "root": 60.0
+   },
+   {
+    "file": "synthlead_66.m4a",
+    "root": 66.0
+   },
+   {
+    "file": "synthlead_72.m4a",
+    "root": 72.0
+   },
+   {
+    "file": "synthlead_78.m4a",
+    "root": 78.0
+   },
+   {
+    "file": "synthlead_84.m4a",
+    "root": 84.0
+   },
+   {
+    "file": "synthlead_90.m4a",
+    "root": 90.0
+   },
+   {
+    "file": "synthlead_96.m4a",
+    "root": 96.0
+   }
+  ],
+  "synthpad": [
+   {
+    "file": "synthpad_24.m4a",
+    "root": 24.0
+   },
+   {
+    "file": "synthpad_30.m4a",
+    "root": 30.0
+   },
+   {
+    "file": "synthpad_36.m4a",
+    "root": 36.0
+   },
+   {
+    "file": "synthpad_42.m4a",
+    "root": 42.0
+   },
+   {
+    "file": "synthpad_48.m4a",
+    "root": 48.0
+   },
+   {
+    "file": "synthpad_54.m4a",
+    "root": 54.0
+   },
+   {
+    "file": "synthpad_60.m4a",
+    "root": 60.0
+   },
+   {
+    "file": "synthpad_66.m4a",
+    "root": 66.0
+   },
+   {
+    "file": "synthpad_72.m4a",
+    "root": 72.0
+   },
+   {
+    "file": "synthpad_78.m4a",
+    "root": 78.0
+   },
+   {
+    "file": "synthpad_84.m4a",
+    "root": 84.0
+   },
+   {
+    "file": "synthpad_90.m4a",
+    "root": 90.0
+   },
+   {
+    "file": "synthpad_96.m4a",
+    "root": 96.0
+   }
+  ],
+  "trombone": [
+   {
+    "file": "trombone_34.m4a",
+    "root": 34.019
+   },
+   {
+    "file": "trombone_37.m4a",
+    "root": 37.002
+   },
+   {
+    "file": "trombone_39.m4a",
+    "root": 39.004
+   },
+   {
+    "file": "trombone_41.m4a",
+    "root": 41.008
+   },
+   {
+    "file": "trombone_46.m4a",
+    "root": 45.999
+   },
+   {
+    "file": "trombone_50.m4a",
+    "root": 49.996
+   },
+   {
+    "file": "trombone_53.m4a",
+    "root": 53.0
+   },
+   {
+    "file": "trombone_60.m4a",
+    "root": 60.004
+   },
+   {
+    "file": "trombone_61.m4a",
+    "root": 61.002
+   },
+   {
+    "file": "trombone_63.m4a",
+    "root": 63.002
+   },
+   {
+    "file": "trombone_65.m4a",
+    "root": 65.003
+   }
+  ],
+  "trumpet": [
+   {
+    "file": "trumpet_53.m4a",
+    "root": 52.997
+   },
+   {
+    "file": "trumpet_57.m4a",
+    "root": 57.022
+   },
+   {
+    "file": "trumpet_60.m4a",
+    "root": 60.005
+   },
+   {
+    "file": "trumpet_63.m4a",
+    "root": 63.02
+   },
+   {
+    "file": "trumpet_67.m4a",
+    "root": 67.042
+   },
+   {
+    "file": "trumpet_70.m4a",
+    "root": 70.017
+   },
+   {
+    "file": "trumpet_74.m4a",
+    "root": 74.012
+   },
+   {
+    "file": "trumpet_77.m4a",
+    "root": 77.023
+   },
+   {
+    "file": "trumpet_81.m4a",
+    "root": 81.031
+   },
+   {
+    "file": "trumpet_84.m4a",
+    "root": 83.989
+   }
+  ],
+  "tuba": [
+   {
+    "file": "tuba_29.m4a",
+    "root": 28.954
+   },
+   {
+    "file": "tuba_34.m4a",
+    "root": 33.993
+   },
+   {
+    "file": "tuba_39.m4a",
+    "root": 39.011
+   },
+   {
+    "file": "tuba_41.m4a",
+    "root": 41.033
+   },
+   {
+    "file": "tuba_46.m4a",
+    "root": 46.013
+   },
+   {
+    "file": "tuba_50.m4a",
+    "root": 49.952
+   },
+   {
+    "file": "tuba_53.m4a",
+    "root": 52.993
+   },
+   {
+    "file": "tuba_58.m4a",
+    "root": 58.025
+   },
+   {
+    "file": "tuba_62.m4a",
+    "root": 61.981
+   }
+  ],
+  "violin": [
+   {
+    "file": "violin_55.m4a",
+    "root": 54.976
+   },
+   {
+    "file": "violin_57.m4a",
+    "root": 57.024
+   },
+   {
+    "file": "violin_60.m4a",
+    "root": 60.048
+   },
+   {
+    "file": "violin_64.m4a",
+    "root": 64.061
+   },
+   {
+    "file": "violin_67.m4a",
+    "root": 67.046
+   },
+   {
+    "file": "violin_69.m4a",
+    "root": 69.063
+   },
+   {
+    "file": "violin_72.m4a",
+    "root": 72.06
+   },
+   {
+    "file": "violin_76.m4a",
+    "root": 76.149
+   },
+   {
+    "file": "violin_79.m4a",
+    "root": 79.056
+   },
+   {
+    "file": "violin_81.m4a",
+    "root": 81.069
+   },
+   {
+    "file": "violin_84.m4a",
+    "root": 83.953
+   },
+   {
+    "file": "violin_88.m4a",
+    "root": 88.095
+   },
+   {
+    "file": "violin_91.m4a",
+    "root": 91.109
+   },
+   {
+    "file": "violin_93.m4a",
+    "root": 93.175
+   },
+   {
+    "file": "violin_96.m4a",
+    "root": 96.01
+   }
+  ],
+  "violinshort": [
+   {
+    "file": "violinshort_55.m4a",
+    "root": 55.005
+   },
+   {
+    "file": "violinshort_57.m4a",
+    "root": 56.969
+   },
+   {
+    "file": "violinshort_60.m4a",
+    "root": 59.977
+   },
+   {
+    "file": "violinshort_64.m4a",
+    "root": 64.03
+   },
+   {
+    "file": "violinshort_67.m4a",
+    "root": 66.996
+   },
+   {
+    "file": "violinshort_69.m4a",
+    "root": 69.106
+   },
+   {
+    "file": "violinshort_72.m4a",
+    "root": 72.013
+   },
+   {
+    "file": "violinshort_76.m4a",
+    "root": 76.021
+   },
+   {
+    "file": "violinshort_79.m4a",
+    "root": 79.031
+   },
+   {
+    "file": "violinshort_81.m4a",
+    "root": 81.109
+   },
+   {
+    "file": "violinshort_84.m4a",
+    "root": 84.025
+   },
+   {
+    "file": "violinshort_88.m4a",
+    "root": 88.02
+   },
+   {
+    "file": "violinshort_91.m4a",
+    "root": 90.992
+   },
+   {
+    "file": "violinshort_93.m4a",
+    "root": 93.018
+   },
+   {
+    "file": "violinshort_96.m4a",
+    "root": 96.004
+   }
+  ]
+ },
+ "releases": {
+  "grand": {
+   "files": [
+    {
+     "file": "grand_release_21.m4a",
+     "key": 21
+    },
+    {
+     "file": "grand_release_22.m4a",
+     "key": 22
+    },
+    {
+     "file": "grand_release_23.m4a",
+     "key": 23
+    },
+    {
+     "file": "grand_release_24.m4a",
+     "key": 24
+    },
+    {
+     "file": "grand_release_25.m4a",
+     "key": 25
+    },
+    {
+     "file": "grand_release_26.m4a",
+     "key": 26
+    },
+    {
+     "file": "grand_release_27.m4a",
+     "key": 27
+    },
+    {
+     "file": "grand_release_28.m4a",
+     "key": 28
+    },
+    {
+     "file": "grand_release_29.m4a",
+     "key": 29
+    },
+    {
+     "file": "grand_release_30.m4a",
+     "key": 30
+    },
+    {
+     "file": "grand_release_31.m4a",
+     "key": 31
+    },
+    {
+     "file": "grand_release_32.m4a",
+     "key": 32
+    },
+    {
+     "file": "grand_release_33.m4a",
+     "key": 33
+    },
+    {
+     "file": "grand_release_34.m4a",
+     "key": 34
+    },
+    {
+     "file": "grand_release_35.m4a",
+     "key": 35
+    },
+    {
+     "file": "grand_release_36.m4a",
+     "key": 36
+    },
+    {
+     "file": "grand_release_37.m4a",
+     "key": 37
+    },
+    {
+     "file": "grand_release_38.m4a",
+     "key": 38
+    },
+    {
+     "file": "grand_release_39.m4a",
+     "key": 39
+    },
+    {
+     "file": "grand_release_40.m4a",
+     "key": 40
+    },
+    {
+     "file": "grand_release_41.m4a",
+     "key": 41
+    },
+    {
+     "file": "grand_release_42.m4a",
+     "key": 42
+    },
+    {
+     "file": "grand_release_43.m4a",
+     "key": 43
+    },
+    {
+     "file": "grand_release_44.m4a",
+     "key": 44
+    },
+    {
+     "file": "grand_release_45.m4a",
+     "key": 45
+    },
+    {
+     "file": "grand_release_46.m4a",
+     "key": 46
+    },
+    {
+     "file": "grand_release_47.m4a",
+     "key": 47
+    },
+    {
+     "file": "grand_release_48.m4a",
+     "key": 48
+    },
+    {
+     "file": "grand_release_49.m4a",
+     "key": 49
+    },
+    {
+     "file": "grand_release_50.m4a",
+     "key": 50
+    },
+    {
+     "file": "grand_release_51.m4a",
+     "key": 51
+    },
+    {
+     "file": "grand_release_52.m4a",
+     "key": 52
+    },
+    {
+     "file": "grand_release_53.m4a",
+     "key": 53
+    },
+    {
+     "file": "grand_release_54.m4a",
+     "key": 54
+    },
+    {
+     "file": "grand_release_55.m4a",
+     "key": 55
+    },
+    {
+     "file": "grand_release_56.m4a",
+     "key": 56
+    },
+    {
+     "file": "grand_release_57.m4a",
+     "key": 57
+    },
+    {
+     "file": "grand_release_58.m4a",
+     "key": 58
+    },
+    {
+     "file": "grand_release_59.m4a",
+     "key": 59
+    },
+    {
+     "file": "grand_release_60.m4a",
+     "key": 60
+    },
+    {
+     "file": "grand_release_61.m4a",
+     "key": 61
+    },
+    {
+     "file": "grand_release_62.m4a",
+     "key": 62
+    },
+    {
+     "file": "grand_release_63.m4a",
+     "key": 63
+    },
+    {
+     "file": "grand_release_64.m4a",
+     "key": 64
+    },
+    {
+     "file": "grand_release_65.m4a",
+     "key": 65
+    },
+    {
+     "file": "grand_release_66.m4a",
+     "key": 66
+    },
+    {
+     "file": "grand_release_67.m4a",
+     "key": 67
+    },
+    {
+     "file": "grand_release_68.m4a",
+     "key": 68
+    },
+    {
+     "file": "grand_release_69.m4a",
+     "key": 69
+    },
+    {
+     "file": "grand_release_70.m4a",
+     "key": 70
+    },
+    {
+     "file": "grand_release_71.m4a",
+     "key": 71
+    },
+    {
+     "file": "grand_release_72.m4a",
+     "key": 72
+    },
+    {
+     "file": "grand_release_73.m4a",
+     "key": 73
+    },
+    {
+     "file": "grand_release_74.m4a",
+     "key": 74
+    },
+    {
+     "file": "grand_release_75.m4a",
+     "key": 75
+    },
+    {
+     "file": "grand_release_76.m4a",
+     "key": 76
+    },
+    {
+     "file": "grand_release_77.m4a",
+     "key": 77
+    },
+    {
+     "file": "grand_release_78.m4a",
+     "key": 78
+    },
+    {
+     "file": "grand_release_79.m4a",
+     "key": 79
+    },
+    {
+     "file": "grand_release_80.m4a",
+     "key": 80
+    },
+    {
+     "file": "grand_release_81.m4a",
+     "key": 81
+    },
+    {
+     "file": "grand_release_82.m4a",
+     "key": 82
+    },
+    {
+     "file": "grand_release_83.m4a",
+     "key": 83
+    },
+    {
+     "file": "grand_release_84.m4a",
+     "key": 84
+    },
+    {
+     "file": "grand_release_85.m4a",
+     "key": 85
+    },
+    {
+     "file": "grand_release_86.m4a",
+     "key": 86
+    },
+    {
+     "file": "grand_release_87.m4a",
+     "key": 87
+    },
+    {
+     "file": "grand_release_88.m4a",
+     "key": 88
+    },
+    {
+     "file": "grand_release_89.m4a",
+     "key": 89
+    },
+    {
+     "file": "grand_release_90.m4a",
+     "key": 90
+    },
+    {
+     "file": "grand_release_91.m4a",
+     "key": 91
+    },
+    {
+     "file": "grand_release_92.m4a",
+     "key": 92
+    },
+    {
+     "file": "grand_release_93.m4a",
+     "key": 93
+    },
+    {
+     "file": "grand_release_94.m4a",
+     "key": 94
+    },
+    {
+     "file": "grand_release_95.m4a",
+     "key": 95
+    },
+    {
+     "file": "grand_release_96.m4a",
+     "key": 96
+    },
+    {
+     "file": "grand_release_97.m4a",
+     "key": 97
+    },
+    {
+     "file": "grand_release_98.m4a",
+     "key": 98
+    },
+    {
+     "file": "grand_release_99.m4a",
+     "key": 99
+    },
+    {
+     "file": "grand_release_100.m4a",
+     "key": 100
+    },
+    {
+     "file": "grand_release_101.m4a",
+     "key": 101
+    },
+    {
+     "file": "grand_release_102.m4a",
+     "key": 102
+    },
+    {
+     "file": "grand_release_103.m4a",
+     "key": 103
+    },
+    {
+     "file": "grand_release_104.m4a",
+     "key": 104
+    },
+    {
+     "file": "grand_release_105.m4a",
+     "key": 105
+    },
+    {
+     "file": "grand_release_106.m4a",
+     "key": 106
+    },
+    {
+     "file": "grand_release_107.m4a",
+     "key": 107
+    },
+    {
+     "file": "grand_release_108.m4a",
+     "key": 108
+    }
+   ],
+   "gainDb": -40.0
+  }
+ }
+}

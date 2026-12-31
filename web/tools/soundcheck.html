@@ -1,0 +1,182 @@
+<!doctype html>
+<!--
+  Renders what the piano plays, without speakers, and measures it. Start the dev
+  server (npm run dev) and open /tools/soundcheck.html; the numbers
+  appear on the page as JSON. See README.md, "Checking the sound".
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>running</title>
+  </head>
+  <body>
+    <pre id="out">running</pre>
+    <script type="module">
+      import { AudioEngine } from '/src/audio/audioEngine.ts';
+
+      const RATE = 48000;
+      const TICK = 0.01;
+
+      const db = (x) => (x > 0 ? Math.round(200 * Math.log10(x)) / 10 : -200);
+
+      /** Loudness of each 10 ms of the rendered sound, both channels together, in dBFS. */
+      function envelope(buffer) {
+        const left = buffer.getChannelData(0);
+        const right = buffer.getChannelData(1);
+        const size = Math.round(RATE * TICK);
+        const out = [];
+        for (let start = 0; start + size <= left.length; start += size) {
+          let sum = 0;
+          for (let i = start; i < start + size; i++) {
+            sum += (left[i] * left[i] + right[i] * right[i]) / 2;
+          }
+          out.push(db(Math.sqrt(sum / size)));
+        }
+        return out;
+      }
+
+      /** How much louder the right channel is than the left over a stretch, in dB. */
+      function balance(buffer, from, to) {
+        const left = buffer.getChannelData(0);
+        const right = buffer.getChannelData(1);
+        let l = 0;
+        let r = 0;
+        for (let i = Math.round(from * RATE); i < Math.round(to * RATE); i++) {
+          l += left[i] * left[i];
+          r += right[i] * right[i];
+        }
+        return Math.round(100 * Math.log10(r / l)) / 10;
+      }
+
+      function peak(buffer) {
+        let max = 0;
+        for (let c = 0; c < buffer.numberOfChannels; c++) {
+          const data = buffer.getChannelData(c);
+          for (let i = 0; i < data.length; i++) max = Math.max(max, Math.abs(data[i]));
+        }
+        return db(max);
+      }
+
+      /**
+       * Plays `events` ({ at: seconds, on: midi } or { at, off: midi }, with an
+       * optional `velocity`) through the engine and returns the rendered sound.
+       */
+      async function render(seconds, events, velocity) {
+        const offline = new OfflineAudioContext(2, RATE * seconds, RATE);
+        const resume = OfflineAudioContext.prototype.resume.bind(offline);
+        // The engine resumes a suspended context; here the test decides when.
+        offline.resume = () => Promise.resolve();
+        const engine = new AudioEngine(() => offline);
+        engine.reverb = 'off';
+        engine.ensureContext();
+
+        // Wait until every recording the notes will use has been fetched.
+        const keys = [...new Set(events.filter((e) => e.on !== undefined).map((e) => e.on))];
+        const loaded = () =>
+          keys.every((midi) =>
+            [false, true].every((alternate) => {
+              const touch = events.find((e) => e.on === midi).velocity ?? velocity;
+              // Asking for a note also asks the bank to fetch its recording.
+              engine.bank.sample(offline, midi, 'grand', touch, alternate);
+              const release = engine.bank.releaseSound(offline, 'grand', midi);
+              return engine.bank.hasRecording('grand', midi, touch, alternate) && release !== null;
+            }),
+          );
+        for (let tries = 0; !loaded(); tries++) {
+          if (tries > 300) throw new Error('recordings did not load');
+          await new Promise((done) => setTimeout(done, 100));
+        }
+
+        const ticks = Math.floor(seconds / TICK);
+        for (let k = 1; k < ticks; k++) {
+          void offline.suspend(k * TICK).then(() => {
+            for (const event of events) {
+              if (Math.round(event.at / TICK) !== k) continue;
+              if (event.on !== undefined) engine.noteOn(event.on, event.velocity ?? velocity);
+              else engine.noteOff(event.off);
+            }
+            void resume();
+          });
+        }
+        const buffer = await offline.startRendering();
+        return { buffer };
+      }
+
+      /** Keys pressed one after another, each let go as the next goes down. */
+      function run(keys, gap, hold, start = 0.2) {
+        const events = [];
+        keys.forEach((midi, i) => {
+          events.push({ at: start + i * gap, on: midi });
+          events.push({ at: start + i * gap + hold, off: midi });
+        });
+        return events;
+      }
+
+      async function main() {
+        const results = {};
+
+        // One key held for 0.4 s and let go: how quickly does it die away?
+        {
+          const { buffer } = await render(1.6, [{ at: 0.2, on: 60 }, { at: 0.6, off: 60 }], 0.85);
+          const env = envelope(buffer);
+          const before = env[59];
+          results.release = {
+            envelope: env.slice(18, 100),
+            levelBeforeRelease: before,
+            dropAfterMs: Object.fromEntries(
+              [20, 50, 100, 150, 200, 250, 300].map((ms) => [ms, Math.round((env[60 + ms / 10] - before) * 10) / 10]),
+            ),
+          };
+        }
+
+        // A fast scale, ten notes a second.
+        for (const [name, velocity] of [['scale', 0.85], ['loudScale', 1.0]]) {
+          const scale = [60, 62, 64, 65, 67, 69, 71, 72];
+          const { buffer } = await render(1.8, run(scale, 0.1, 0.09), velocity);
+          results[name] = {
+            peak: peak(buffer),
+            // Left-right balance of each note of the scale.
+            balance: scale.map((_, i) => balance(buffer, 0.2 + i * 0.1, 0.29 + i * 0.1)),
+            envelope: envelope(buffer).slice(18, 110),
+          };
+        }
+
+        // The same key struck six times, ten times a second.
+        {
+          const { buffer } = await render(1.6, run([60, 60, 60, 60, 60, 60], 0.1, 0.06), 0.85);
+          results.repeat = {
+            // Left-right balance of each strike: they should not swing from side to side.
+            balance: [0, 1, 2, 3, 4, 5].map((i) => balance(buffer, 0.2 + i * 0.1, 0.26 + i * 0.1)),
+            peak: peak(buffer),
+            envelope: envelope(buffer).slice(18, 90),
+          };
+        }
+
+        // Four loud notes at once, three times.
+        {
+          const events = [];
+          for (let i = 0; i < 3; i++) {
+            for (const midi of [48, 60, 64, 67]) {
+              events.push({ at: 0.2 + i * 0.3, on: midi });
+              events.push({ at: 0.2 + i * 0.3 + 0.25, off: midi });
+            }
+          }
+          const { buffer } = await render(1.6, events, 1.0);
+          results.loudChords = { peak: peak(buffer) };
+        }
+        return results;
+      }
+
+      main()
+        .then((results) => JSON.stringify(results))
+        .catch((error) => JSON.stringify({ error: String(error) }))
+        .then((text) => {
+          document.getElementById('out').textContent = text;
+          document.title = 'done';
+          // A script that runs this page without a window asks for the numbers to be sent to it.
+          const report = new URLSearchParams(location.search).get('report');
+          if (report) void fetch(report, { method: 'POST', body: text });
+        });
+    </script>
+  </body>
+</html>

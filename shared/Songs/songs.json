@@ -1,0 +1,394 @@
+[
+  {
+    "file": "moonlight_sonata_1.mid",
+    "title": "Moonlight Sonata, 1st movement",
+    "detail": "Beethoven · Mutopia Project, typeset by Stewart Holmes, CC BY-SA 2.5",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.87
+      }
+    ],
+    "tempo": 52
+  },
+  {
+    "file": "fur_elise.mid",
+    "title": "Für Elise",
+    "detail": "Beethoven · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.9
+      }
+    ],
+    "tempo": 65
+  },
+  {
+    "file": "bach_prelude_c.mid",
+    "title": "Prelude in C major, BWV 846",
+    "detail": "J. S. Bach · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 1.15
+      }
+    ],
+    "tempo": 69
+  },
+  {
+    "file": "clair_de_lune.mid",
+    "title": "Clair de Lune",
+    "detail": "Debussy · Mutopia Project, public domain",
+    "tempo": 60
+  },
+  {
+    "file": "ode_to_joy.mid",
+    "title": "Ode to Joy",
+    "detail": "Beethoven · words \"Joyful, Joyful, We Adore Thee\" by Henry van Dyke · Mutopia Project, public domain",
+    "tempo": 100
+  },
+  {
+    "file": "gymnopedie_1.mid",
+    "title": "Gymnopédie No. 1",
+    "detail": "Satie · Mutopia Project, public domain",
+    "tempo": 60
+  },
+  {
+    "file": "rondo_alla_turca.mid",
+    "title": "Rondo alla Turca",
+    "detail": "Mozart · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 2.1
+      }
+    ],
+    "tempo": 126
+  },
+  {
+    "file": "the_entertainer.mid",
+    "title": "The Entertainer",
+    "detail": "Scott Joplin · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 1.15
+      }
+    ],
+    "tempo": 83
+  },
+  {
+    "file": "maple_leaf_rag.mid",
+    "title": "Maple Leaf Rag",
+    "detail": "Scott Joplin · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.82
+      }
+    ],
+    "tempo": 98
+  },
+  {
+    "file": "arabesque_1.mid",
+    "title": "Arabesque No. 1",
+    "detail": "Debussy · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.72
+      }
+    ],
+    "tempo": 104
+  },
+  {
+    "file": "chopin_prelude_e_minor.mid",
+    "title": "Prelude in E minor, Op. 28 No. 4",
+    "detail": "Chopin · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.85
+      }
+    ],
+    "tempo": 48
+  },
+  {
+    "file": "bach_invention_4.mid",
+    "title": "Invention No. 4 in D minor",
+    "detail": "J. S. Bach · Mutopia Project, public domain",
+    "tempo": 90
+  },
+  {
+    "file": "toccata_and_fugue.mid",
+    "title": "Toccata and Fugue in D minor, BWV 565",
+    "detail": "J. S. Bach, for organ · Mutopia Project, public domain",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 1.0
+      },
+      {
+        "from": 12,
+        "speed": 1.45
+      },
+      {
+        "from": 108,
+        "speed": 0.9
+      },
+      {
+        "from": 116,
+        "speed": 1.2
+      },
+      {
+        "from": 504,
+        "speed": 0.9
+      },
+      {
+        "from": 528,
+        "speed": 1.25
+      },
+      {
+        "from": 560,
+        "speed": 0.8
+      }
+    ],
+    "tempo": 60
+  },
+  {
+    "file": "rule_britannia_short.mid",
+    "title": "Rule, Britannia! (first verse)",
+    "detail": "Thomas Arne, arranged for four voices by A. Neithardt · with words · Mutopia Project, public domain",
+    "tempo": 88
+  },
+  {
+    "file": "rule_britannia.mid",
+    "title": "Rule, Britannia! (all six verses)",
+    "detail": "Thomas Arne, words by James Thomson · all six verses, with words · from A. Neithardt's arrangement, Mutopia Project, public domain",
+    "tempo": 88
+  },
+  {
+    "file": "vivaldi_spring_1.mid",
+    "title": "The Four Seasons: Spring, 1st movement",
+    "detail": "Vivaldi, for strings · Mutopia Project, CC BY-SA 3.0",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.87
+      }
+    ],
+    "tempo": 100
+  },
+  {
+    "file": "vivaldi_summer_3.mid",
+    "title": "The Four Seasons: Summer, 3rd movement",
+    "detail": "Vivaldi, for strings · Mutopia Project, CC BY-SA 3.0",
+    "tempo": 150
+  },
+  {
+    "file": "vivaldi_autumn_1.mid",
+    "title": "The Four Seasons: Autumn, 1st movement",
+    "detail": "Vivaldi, for strings · Mutopia Project, CC BY-SA 3.0",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.76
+      }
+    ],
+    "tempo": 91
+  },
+  {
+    "file": "vivaldi_winter_1.mid",
+    "title": "The Four Seasons: Winter, 1st movement",
+    "detail": "Vivaldi, for strings · Mutopia Project, CC BY-SA 3.0",
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.57
+      }
+    ],
+    "tempo": 80
+  },
+  {
+    "file": "happy_birthday.mid",
+    "title": "Happy Birthday to You",
+    "detail": "Traditional (melody by Mildred and Patty Hill) · arranged for this app, public domain",
+    "tempo": 100
+  },
+  {
+    "file": "jingle_bells.mid",
+    "title": "Jingle Bells",
+    "detail": "James Lord Pierpont · with words · written out for this app, public domain",
+    "tempo": 176
+  },
+  {
+    "file": "home_on_the_range.mid",
+    "title": "Home on the Range",
+    "detail": "Traditional (words by Brewster Higley) · with words · written out for this app, public domain",
+    "tempo": 108
+  },
+  {
+    "file": "amazing_grace.mid",
+    "title": "Amazing Grace",
+    "detail": "Traditional (words by John Newton) · with words · written out for this app, public domain",
+    "tempo": 84
+  },
+  {
+    "file": "when_the_saints.mid",
+    "title": "When the Saints Go Marching In",
+    "detail": "Traditional · with words · written out for this app, public domain",
+    "tempo": 120
+  },
+  {
+    "file": "bach_minuet_g.mid",
+    "title": "Minuet in G major, BWV Anh. 114",
+    "detail": "From the notebook for Anna Magdalena Bach (Petzold) · Mutopia Project, public domain",
+    "tempo": 126,
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.9
+      }
+    ]
+  },
+  {
+    "file": "bach_prelude_c_minor.mid",
+    "title": "Prelude in C minor, BWV 847",
+    "detail": "J. S. Bach · Mutopia Project, public domain",
+    "tempo": 120
+  },
+  {
+    "file": "sheep_may_safely_graze.mid",
+    "title": "Sheep May Safely Graze",
+    "detail": "J. S. Bach, for two flutes, soprano and continuo · Mutopia Project, public domain",
+    "tempo": 60
+  },
+  {
+    "file": "gymnopedie_3.mid",
+    "title": "Gymnopédie No. 3",
+    "detail": "Satie · Mutopia Project, public domain",
+    "tempo": 60
+  },
+  {
+    "file": "burgmuller_arabesque.mid",
+    "title": "Arabesque, Op. 100 No. 2",
+    "detail": "Burgmüller · Mutopia Project, public domain",
+    "tempo": 152
+  },
+  {
+    "file": "marche_militaire.mid",
+    "title": "Marche militaire No. 1",
+    "detail": "Schubert, for piano four hands · Mutopia Project, public domain",
+    "tempo": 120
+  },
+  {
+    "file": "schubert_ave_maria.mid",
+    "title": "Ave Maria",
+    "detail": "Schubert, for voice and piano · Mutopia Project, public domain",
+    "tempo": 28,
+    "sections": [
+      {
+        "from": 0,
+        "speed": 1.15
+      }
+    ]
+  },
+  {
+    "file": "eine_kleine_nachtmusik.mid",
+    "title": "Eine kleine Nachtmusik, 1st movement",
+    "detail": "Mozart, for strings · Mutopia Project, public domain",
+    "tempo": 144
+  },
+  {
+    "file": "mountain_king.mid",
+    "title": "In the Hall of the Mountain King",
+    "detail": "Grieg · Mutopia Project, public domain",
+    "tempo": 138
+  },
+  {
+    "file": "troldhaugen.mid",
+    "title": "Wedding Day at Troldhaugen",
+    "detail": "Grieg · Mutopia Project, public domain",
+    "tempo": 120
+  },
+  {
+    "file": "elite_syncopations.mid",
+    "title": "Elite Syncopations",
+    "detail": "Scott Joplin · Mutopia Project, public domain",
+    "tempo": 84,
+    "sections": [
+      {
+        "from": 0,
+        "speed": 1.4
+      }
+    ]
+  },
+  {
+    "file": "pineapple_rag.mid",
+    "title": "Pineapple Rag",
+    "detail": "Scott Joplin · Mutopia Project, public domain",
+    "tempo": 88,
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.88
+      }
+    ]
+  },
+  {
+    "file": "greensleeves.mid",
+    "title": "Greensleeves",
+    "detail": "Traditional · Mutopia Project, public domain",
+    "tempo": 120,
+    "sections": [
+      {
+        "from": 0,
+        "speed": 0.8
+      }
+    ]
+  },
+  {
+    "file": "beethoven_symphony_5_1.mid",
+    "title": "Symphony No. 5, 1st movement",
+    "detail": "Beethoven, for full orchestra · Mutopia Project, public domain",
+    "tempo": 192,
+    "instruments": {
+      "five": "horn",
+      "six": "trumpet"
+    }
+  },
+  {
+    "file": "beethoven_piano_concerto_3.mid",
+    "title": "Piano Concerto No. 3, 1st movement",
+    "detail": "Beethoven, for piano and orchestra · Mutopia Project, public domain",
+    "tempo": 132,
+    "instruments": {
+      "five": "horn",
+      "six": "trumpet",
+      "eight": "grand",
+      "nine": "grand"
+    }
+  },
+  {
+    "file": "beethoven_romance_f.mid",
+    "title": "Romance in F for violin and orchestra",
+    "detail": "Beethoven · Mutopia Project, public domain",
+    "tempo": 48,
+    "instruments": {
+      "four": "horn",
+      "five": "violin"
+    }
+  },
+  {
+    "file": "mozart_symphony_18_1.mid",
+    "title": "Symphony No. 18, 1st movement",
+    "detail": "Mozart, for flutes, horns and strings · Mutopia Project, public domain",
+    "tempo": 124
+  },
+  {
+    "file": "dvorak_symphony_7_3.mid",
+    "title": "Symphony No. 7, 3rd movement (Scherzo)",
+    "detail": "Dvořák, for full orchestra · Mutopia Project, public domain",
+    "tempo": 240
+  }
+]
