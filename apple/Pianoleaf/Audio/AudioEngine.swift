@@ -1,38 +1,6 @@
 import AVFoundation
+import OSLog
 import QuartzCore
-
-/// The room the keyboard is heard in.
-enum Reverb: String, CaseIterable, Identifiable {
-    case off, room, hall, cathedral
-
-    var id: String { rawValue }
-    var title: String {
-        switch self {
-        case .off: return "No reverb"
-        case .room: return "Room"
-        case .hall: return "Concert hall"
-        case .cathedral: return "Cathedral"
-        }
-    }
-
-    fileprivate var preset: AVAudioUnitReverbPreset {
-        switch self {
-        case .off, .room: return .mediumRoom
-        case .hall: return .largeHall
-        case .cathedral: return .cathedral
-        }
-    }
-
-    /// How much of the sound is reverberation, 0...100.
-    fileprivate var mix: Float {
-        switch self {
-        case .off: return 0
-        case .room: return 28
-        case .hall: return 40
-        case .cathedral: return 55
-        }
-    }
-}
 
 /// Plays the keyboard, drums and bass. Each sound is a short buffer played through a varispeed unit, which shifts a
 /// recording up or down to the requested note.
@@ -200,20 +168,32 @@ final class AudioEngine {
         startLock.lock()
         defer { startLock.unlock() }
         if engine.isRunning { return true }
-        let session = AVAudioSession.sharedInstance()
-        if recording {
-            try? session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothA2DP])
-        } else {
-            try? session.setCategory(.playback, mode: .default, options: [])
-        }
-        try? session.setPreferredIOBufferDuration(0.005)
-        try? session.setActive(true)
+        configureSession()
         engine.prepare()
         do {
             try engine.start()
             return true
         } catch {
+            Logger.app.error("The audio engine did not start: \(error)")
             return false
+        }
+    }
+
+    /// Asks for playing only, or for playing while the microphone records. The app still makes sound if this fails, so
+    /// it carries on.
+    private func configureSession() {
+        let session = AVAudioSession.sharedInstance()
+        do {
+            if recording {
+                try session.setCategory(
+                    .playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothA2DP])
+            } else {
+                try session.setCategory(.playback)
+            }
+            try session.setPreferredIOBufferDuration(0.005)
+            try session.setActive(true)
+        } catch {
+            Logger.app.error("The audio session could not be set up: \(error)")
         }
     }
 
@@ -222,13 +202,7 @@ final class AudioEngine {
     func setRecording(_ on: Bool) {
         guard on != recording else { return }
         recording = on
-        let session = AVAudioSession.sharedInstance()
-        if on {
-            try? session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothA2DP])
-        } else {
-            try? session.setCategory(.playback, mode: .default, options: [])
-        }
-        try? session.setActive(true)
+        configureSession()
         start()
     }
 

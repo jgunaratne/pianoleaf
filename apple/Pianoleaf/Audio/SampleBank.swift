@@ -1,130 +1,5 @@
 import AVFoundation
-
-enum Instrument: String, CaseIterable, Identifiable {
-    case grand, harpsichord, churchOrgan = "churchorgan", orchestra, violin
-    case flute, oboe, clarinet, bassoon, trumpet, horn, trombone, tuba, harp
-    // 1980s synthesisers, made by tools/make_synths.py.
-    case fmPiano = "fmpiano", synthBrass = "synthbrass", synthPad = "synthpad", synthLead = "synthlead"
-
-    var id: String { rawValue }
-    var title: String {
-        switch self {
-        case .grand: return "Grand Piano"
-        case .churchOrgan: return "Church Organ"
-        case .harpsichord: return "Harpsichord"
-        case .orchestra: return "String Orchestra"
-        case .violin: return "Solo Violin"
-        case .flute: return "Flute"
-        case .oboe: return "Oboe"
-        case .clarinet: return "Clarinet"
-        case .bassoon: return "Bassoon"
-        case .trumpet: return "Trumpet"
-        case .horn: return "French Horn"
-        case .trombone: return "Trombone"
-        case .tuba: return "Tuba"
-        case .harp: return "Harp"
-        case .fmPiano: return "FM Electric Piano"
-        case .synthBrass: return "Synth Brass"
-        case .synthPad: return "Synth Pad"
-        case .synthLead: return "Synth Lead"
-        }
-    }
-
-    /// The headings instruments are listed under, in order.
-    static let families = ["Keyboards and harp", "Strings", "Woodwind", "Brass", "1980s synthesisers"]
-
-    var family: String {
-        switch self {
-        case .grand, .harpsichord, .churchOrgan, .harp: return "Keyboards and harp"
-        case .orchestra, .violin: return "Strings"
-        case .flute, .oboe, .clarinet, .bassoon: return "Woodwind"
-        case .trumpet, .horn, .trombone, .tuba: return "Brass"
-        case .fmPiano, .synthBrass, .synthPad, .synthLead: return "1980s synthesisers"
-        }
-    }
-
-    /// Bowed strings recorded for this app's orchestra.
-    var isBowed: Bool { self == .orchestra || self == .violin }
-
-    /// Where the instrument sits across the stage, from -1 (left) to 1 (right), as an orchestra is seated: violins on
-    /// the left, cellos and low brass on the right. Nil for instruments that are spread by pitch, like a piano's
-    /// strings.
-    func stagePosition(for midi: Int) -> Float? {
-        switch self {
-        case .orchestra: return midi >= 67 ? -0.35 : (midi >= 55 ? 0.1 : 0.35)
-        case .violin: return -0.15
-        case .harp: return -0.4
-        case .flute: return -0.1
-        case .oboe: return 0.1
-        case .clarinet: return -0.2
-        case .bassoon: return 0.2
-        case .horn: return -0.3
-        case .trumpet: return 0.25
-        case .trombone: return 0.35
-        case .tuba: return 0.4
-        default: return nil
-        }
-    }
-
-    /// Solo woodwind and brass: one player holding a note.
-    var isWind: Bool {
-        switch self {
-        case .flute, .oboe, .clarinet, .bassoon, .trumpet, .horn, .trombone, .tuba: return true
-        default: return false
-        }
-    }
-
-    /// The instrument that stands in for a General MIDI instrument number (0...127), which is how a MIDI file says what
-    /// each part should be played on.
-    static func forProgram(_ program: Int) -> Instrument {
-        switch program {
-        case 0...3: return .grand
-        case 4, 5: return .fmPiano
-        case 6, 7: return .harpsichord
-        case 8...15: return .harp  // bells, vibraphone, marimba
-        case 16...23: return .churchOrgan
-        case 24...39: return .harp  // guitars and plucked basses
-        case 40: return .violin
-        case 41...44: return .orchestra  // viola, cello, double bass, tremolo strings
-        case 45, 46: return .harp  // pizzicato strings, harp
-        case 47...49: return .orchestra  // timpani, string ensembles
-        case 50...55: return .synthPad  // synth strings, choirs
-        case 56, 59, 61: return .trumpet
-        case 57: return .trombone
-        case 58: return .tuba
-        case 60: return .horn
-        case 62, 63: return .synthBrass
-        case 64...67, 71: return .clarinet  // saxophones, clarinet
-        case 68, 69: return .oboe
-        case 70: return .bassoon
-        case 72...79: return .flute
-        case 80...87: return .synthLead
-        case 88...103: return .synthPad
-        default: return .grand
-        }
-    }
-
-    var isOrgan: Bool { self == .churchOrgan }
-    /// Recordings of a real acoustic instrument. Their tone is left exactly as recorded.
-    var isAcoustic: Bool {
-        switch self {
-        case .grand, .harpsichord, .churchOrgan, .orchestra, .violin, .harp: return true
-        default: return isWind
-        }
-    }
-    /// Organs and harpsichords sound the same however hard a key is struck.
-    var ignoresTouch: Bool { isOrgan || self == .harpsichord }
-    /// True for instruments whose notes last for as long as the key is held.
-    var sustains: Bool { isOrgan || isEnsemble }
-    /// Many players bowing together, or detuned synth oscillators drifting against each other: no two moments of the
-    /// sound line up exactly.
-    var isEnsemble: Bool {
-        switch self {
-        case .orchestra, .violin, .churchOrgan, .synthBrass, .synthPad, .synthLead: return true
-        default: return isWind
-        }
-    }
-}
+import OSLog
 
 enum Drum: String, CaseIterable {
     case kick, snare, hat, openhat
@@ -313,10 +188,16 @@ final class SampleBank {
     }
 
     private func findRecordings() {
-        guard let folder = Bundle.main.resourceURL?.appendingPathComponent("Samples"),
-            let data = try? Data(contentsOf: folder.appendingPathComponent("manifest.json")),
-            let manifest = try? JSONDecoder().decode(Manifest.self, from: data)
-        else { return }
+        guard let folder = Bundle.main.resourceURL?.appendingPathComponent("Samples") else { return }
+        let manifest: Manifest
+        do {
+            let data = try Data(contentsOf: folder.appendingPathComponent("manifest.json"))
+            manifest = try JSONDecoder().decode(Manifest.self, from: data)
+        } catch {
+            // Every instrument then plays on the built-in synthesiser.
+            Logger.app.fault("The list of recordings could not be read: \(error)")
+            return
+        }
 
         for (name, entries) in manifest.instruments ?? [:] {
             // "orchestrashort" holds the short bow strokes of "orchestra".
@@ -431,12 +312,19 @@ final class SampleBank {
 
     /// Reads an audio file into memory at 44.1 kHz, in mono or, for a stereo file, in stereo.
     private static func read(_ url: URL) -> AVAudioPCMBuffer? {
-        guard let file = try? AVAudioFile(forReading: url), file.length > 0 else { return nil }
-        let source = file.processingFormat
-        guard let input = AVAudioPCMBuffer(pcmFormat: source, frameCapacity: AVAudioFrameCount(file.length)) else {
+        let input: AVAudioPCMBuffer
+        do {
+            let file = try AVAudioFile(forReading: url)
+            let length = AVAudioFrameCount(file.length)
+            guard length > 0, let buffer = AVAudioPCMBuffer(pcmFormat: file.processingFormat, frameCapacity: length)
+            else { return nil }
+            try file.read(into: buffer)
+            input = buffer
+        } catch {
+            Logger.app.error("\(url.lastPathComponent) could not be read: \(error)")
             return nil
         }
-        do { try file.read(into: input) } catch { return nil }
+        let source = input.format
         let target = source.channelCount >= 2 ? stereoFormat : format
         if source.sampleRate == target.sampleRate && source.channelCount == target.channelCount {
             return input
@@ -456,111 +344,5 @@ final class SampleBank {
             return input
         }
         return result != .error && failure == nil && output.frameLength > 0 ? output : nil
-    }
-}
-
-/// Simple additive synthesis used only when a recording is missing.
-private enum Synth {
-    static func frequency(_ midi: Int) -> Double { 440 * pow(2, (Double(midi) - 69) / 12) }
-
-    static func render(seconds: Double, _ value: (Double) -> Double) -> AVAudioPCMBuffer {
-        let rate = SampleBank.format.sampleRate
-        let count = max(1, Int(seconds * rate))
-        let buffer = AVAudioPCMBuffer(pcmFormat: SampleBank.format, frameCapacity: AVAudioFrameCount(count))!
-        buffer.frameLength = AVAudioFrameCount(count)
-        var values = [Double](repeating: 0, count: count)
-        var peak = 0.0
-        for i in 0..<count {
-            let v = value(Double(i) / rate)
-            values[i] = v
-            peak = max(peak, abs(v))
-        }
-        let gain = peak > 0 ? 0.8 / peak : 0
-        let fade = min(count, Int(0.03 * rate))
-        let out = buffer.floatChannelData![0]
-        for i in 0..<count {
-            var v = values[i] * gain
-            if i >= count - fade { v *= Double(count - 1 - i) / Double(fade) }
-            out[i] = Float(v)
-        }
-        return buffer
-    }
-
-    static func note(_ instrument: Instrument, midi: Int) -> AVAudioPCMBuffer {
-        let f = frequency(midi)
-        let w = 2 * Double.pi * f
-        switch instrument {
-        case .grand, .harpsichord, .harp:
-            return render(seconds: 3.0) { t in
-                var sum = 0.0
-                for h in 1...6 {
-                    let n = Double(h)
-                    sum += sin(w * n * t) / n * exp(-t * (1.2 + 0.5 * n))
-                }
-                return sum * min(1, t / 0.004)
-            }
-        case .fmPiano:
-            return render(seconds: 2.5) { t in
-                let body = sin(w * t) * exp(-t * 1.5)
-                let bell = 0.4 * sin(w * 2 * t) * exp(-t * 3) + 0.25 * sin(w * 7 * t) * exp(-t * 9)
-                return (body + bell) * min(1, t / 0.003)
-            }
-        case .churchOrgan:
-            // A principal chorus: strong fundamental and octave, weaker upper ranks.
-            let ranks: [(Double, Double)] = [(1, 1), (2, 0.6), (3, 0.35), (4, 0.3), (5, 0.12), (6, 0.15), (8, 0.1)]
-            return render(seconds: 4.0) { t in
-                var sum = 0.0
-                for (n, level) in ranks { sum += level * sin(w * n * t) }
-                return sum * min(1, t / 0.04)
-            }
-        case .orchestra, .violin, .synthBrass, .synthPad, .synthLead,
-            .flute, .oboe, .clarinet, .bassoon, .trumpet, .horn, .trombone, .tuba:
-            return render(seconds: 4.0) { t in
-                let vibrato = t + 0.0006 * sin(2 * Double.pi * 5.5 * t)
-                var sum = 0.0
-                for h in 1...8 {
-                    let n = Double(h)
-                    sum += sin(w * n * vibrato) / n
-                }
-                return sum * min(1, t / 0.12)
-            }
-        }
-    }
-
-    static func bass(midi: Int) -> AVAudioPCMBuffer {
-        let w = 2 * Double.pi * frequency(midi)
-        return render(seconds: 1.2) { t in
-            var sum = 0.0
-            for h in 1...4 {
-                let n = Double(h)
-                sum += sin(w * n * t) / pow(n, 1.5)
-            }
-            return sum * exp(-t * 3) * min(1, t / 0.004)
-        }
-    }
-
-    static func drum(_ drum: Drum) -> AVAudioPCMBuffer {
-        switch drum {
-        case .kick:
-            return render(seconds: 0.4) { t in
-                // Pitch sweeps from 155 Hz down to 45 Hz.
-                let phase = 2 * Double.pi * (45 * t + 110 / 30 * (1 - exp(-30 * t)))
-                return sin(phase) * exp(-t * 9)
-            }
-        case .snare:
-            return render(seconds: 0.25) { t in
-                Double.random(in: -1...1) * 0.8 * exp(-t * 22) + sin(2 * Double.pi * 185 * t) * 0.5 * exp(-t * 18)
-            }
-        case .hat, .openhat:
-            let decay: Double = drum == .hat ? 70 : 12
-            var last = 0.0
-            return render(seconds: drum == .hat ? 0.08 : 0.35) { t in
-                // Differencing white noise removes the low end, which is what makes it sound metallic.
-                let noise = Double.random(in: -1...1)
-                let bright = noise - last
-                last = noise
-                return bright * exp(-t * decay)
-            }
-        }
     }
 }

@@ -4,14 +4,14 @@ import UniformTypeIdentifiers
 /// The song list, shown as a sheet: choose a song to play it, import a MIDI file, or swipe an imported song to remove
 /// it.
 struct SongPicker: View {
-    @EnvironmentObject private var model: PianoModel
+    @Environment(PianoModel.self) private var model
     @Environment(\.dismiss) private var dismiss
     @State private var importing = false
     @State private var style = MusicStyle.ballad
     @State private var mood = MusicMood.happy
 
-    private var included: [Song] { model.songs.filter { !model.isImported($0) } }
-    private var imported: [Song] { model.songs.filter { model.isImported($0) } }
+    private var included: [Song] { model.library.songs.filter { !model.library.isImported($0) } }
+    private var imported: [Song] { model.library.songs.filter { model.library.isImported($0) } }
 
     var body: some View {
         NavigationStack {
@@ -24,7 +24,7 @@ struct SongPicker: View {
                         ForEach(MusicMood.allCases) { Text($0.title).tag($0) }
                     }
                     Button {
-                        model.generateSong(style: style, mood: mood)
+                        model.writeSong(style: style, mood: mood)
                         dismiss()
                     } label: {
                         Label("Write and play", systemImage: "wand.and.stars")
@@ -71,6 +71,7 @@ struct SongPicker: View {
                 }
             }
         }
+        .tint(.white)
         .fileImporter(isPresented: $importing, allowedContentTypes: [.midi]) { result in
             guard case .success(let url) = result else { return }
             model.importSong(from: url)
@@ -81,7 +82,7 @@ struct SongPicker: View {
 
     private func row(_ song: Song) -> some View {
         Button {
-            model.select(song)
+            model.player.select(song)
             dismiss()
         } label: {
             HStack(spacing: 12) {
@@ -100,10 +101,10 @@ struct SongPicker: View {
                         .foregroundStyle(.secondary)
                         .accessibilityLabel("\(tempo) quarter notes a minute")
                 }
-                if song.id == model.currentSongID {
-                    Image(systemName: model.songPlaying ? "speaker.wave.2.fill" : "checkmark")
+                if song.id == model.player.song?.id {
+                    Image(systemName: model.player.isPlaying ? "speaker.wave.2.fill" : "checkmark")
                         .foregroundStyle(.white)
-                        .accessibilityLabel(model.songPlaying ? "Playing" : "Selected")
+                        .accessibilityLabel(model.player.isPlaying ? "Playing" : "Selected")
                 }
             }
             .contentShape(Rectangle())

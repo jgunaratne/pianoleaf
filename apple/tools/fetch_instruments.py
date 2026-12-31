@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetches real recorded instruments and writes them to Pianoleaf/Samples.
+"""Fetches real recorded instruments and writes them to Samples.
 
     python3 tools/fetch_instruments.py                 # all of them
     python3 tools/fetch_instruments.py harpsichord     # just one
@@ -51,7 +51,7 @@ from pitch import pitch_at
 # ffmpeg's default AAC coder occasionally mangles a sharp attack (a hammer strike came out
 # 4 dB too loud and distorted); its "fast" coder does not, at the same size.
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "Pianoleaf" / "Samples"
+OUT = ROOT / "Samples"
 CACHE = ROOT / "tools" / ".cache"
 MANIFEST = OUT / "manifest.json"
 

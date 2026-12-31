@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthesises the 1980s synth instruments and writes them to Pianoleaf/Samples.
+"""Synthesises the 1980s synth instruments and writes them to Samples.
 
     python3 tools/make_synths.py            # all four
     python3 tools/make_synths.py synthpad   # just one
@@ -30,7 +30,7 @@ from pathlib import Path
 # ffmpeg's default AAC coder occasionally mangles a sharp attack (a hammer strike came out
 # 4 dB too loud and distorted); its "fast" coder does not, at the same size.
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "Pianoleaf" / "Samples"
+OUT = ROOT / "Samples"
 MANIFEST = OUT / "manifest.json"
 RATE = 44100
 TWO_PI = 2 * math.pi

@@ -2,7 +2,7 @@ import SwiftUI
 
 /// The instruments sheet: what the keyboard plays, and what plays each part of the song.
 struct InstrumentSheet: View {
-    @EnvironmentObject private var model: PianoModel
+    @Environment(PianoModel.self) private var model
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -13,29 +13,29 @@ struct InstrumentSheet: View {
                         InstrumentChooser(
                             title: "Keyboard", offersKeyboard: false,
                             selection: Binding(
-                                get: { model.instrument },
-                                set: { if let chosen = $0 { model.instrument = chosen } }))
+                                get: { model.keyboard.instrument },
+                                set: { if let chosen = $0 { model.keyboard.instrument = chosen } }))
                     } label: {
-                        row("Keyboard", model.instrument.title)
+                        row("Keyboard", model.keyboard.instrument.title)
                     }
                 } footer: {
-                    Text("What the keys play. \(model.soundSource).")
+                    Text("What the keys play. \(model.keyboard.soundSource).")
                 }
 
-                if let song = model.currentSong, !model.songParts.isEmpty {
+                if let song = model.player.song, !model.player.parts.isEmpty {
                     Section {
-                        ForEach(Array(model.songParts.enumerated()), id: \.offset) { index, part in
+                        ForEach(Array(model.player.parts.enumerated()), id: \.offset) { index, part in
                             NavigationLink {
                                 InstrumentChooser(
                                     title: part.name, offersKeyboard: true,
                                     selection: Binding(
-                                        get: { model.instrument(forPart: index) },
-                                        set: { model.setInstrument($0, forPart: index) }))
+                                        get: { model.player.instrument(forPart: index) },
+                                        set: { model.player.setInstrument($0, forPart: index) }))
                             } label: {
                                 row(
                                     part.name,
-                                    model.instrument(forPart: index)?.title
-                                        ?? "Same as keyboard (\(model.instrument.title))")
+                                    model.player.instrument(forPart: index)?.title
+                                        ?? "Same as keyboard (\(model.keyboard.instrument.title))")
                             }
                         }
                     } header: {
@@ -48,13 +48,13 @@ struct InstrumentSheet: View {
 
                     Section {
                         Button {
-                            model.setAllParts(nil)
+                            model.player.followKeyboard()
                         } label: {
                             Label("Play everything on the keyboard instrument", systemImage: "pianokeys")
                         }
-                        .disabled(model.allPartsFollowKeyboard)
+                        .disabled(model.player.allPartsFollowKeyboard)
                         Button {
-                            model.resetParts()
+                            model.player.resetInstruments()
                         } label: {
                             Label("Use the song's own instruments", systemImage: "arrow.uturn.backward")
                         }
@@ -73,6 +73,7 @@ struct InstrumentSheet: View {
                 }
             }
         }
+        .tint(.white)
     }
 
     private func row(_ title: String, _ value: String) -> some View {

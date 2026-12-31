@@ -41,6 +41,17 @@ Signing & Capabilities. It needs iOS 17, iPadOS 17 or macOS 14.
 
 Drums and bass are synthesised. No backing tracks are included; import your own audio files.
 
+Press Command-U to run the tests. New files are added to the project by putting them in a folder.
+
+| Folder | Contents |
+|---|---|
+| `Pianoleaf/App/` | The app itself, and the model that connects the parts below |
+| `Pianoleaf/Audio/` | The sound engine, instruments, recordings and reverb |
+| `Pianoleaf/Keyboard/` | The keys being played and the notes on the staff |
+| `Pianoleaf/Songs/` | MIDI files, the song library, the player and the song writer |
+| `Pianoleaf/PlayAlong/` | The beat, backing tracks and voice recording |
+| `Pianoleaf/Views/` | Everything on screen |
+
 ## Layout
 
 | Folder | Contents |
@@ -67,7 +78,7 @@ The recordings are included. These scripts recreate them, and need Python 3 and 
 | `apple/tools/fetch_instruments.py` | Harpsichord, organ, strings, woodwind, brass and harp |
 | `apple/tools/make_synths.py` | The synthesisers |
 
-The last two write to `apple/Pianoleaf/Samples`; the web version uses copies of the same files.
+The last two write to `apple/Samples`; the web version uses copies of the same files.
 
 To check the sound without speakers, run `npm run dev` and open `/tools/soundcheck.html`. It
 reports loudness and stereo balance for a set of test notes.

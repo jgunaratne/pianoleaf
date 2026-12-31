@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetches a real grand piano and writes it to Pianoleaf/Samples as the "grand" instrument.
+"""Fetches a real grand piano and writes it to Samples as the "grand" instrument.
 
     python3 tools/fetch_piano.py
 
@@ -26,7 +26,7 @@ from pathlib import Path
 # ffmpeg's default AAC coder occasionally mangles a sharp attack (a hammer strike came out
 # 4 dB too loud and distorted); its "fast" coder does not, at the same size.
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "Pianoleaf" / "Samples"
+OUT = ROOT / "Samples"
 CACHE = ROOT / "tools" / ".cache" / "salamander"
 MANIFEST = OUT / "manifest.json"
 SOURCE = "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/master/Samples"

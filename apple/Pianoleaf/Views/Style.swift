@@ -3,6 +3,8 @@ import SwiftUI
 /// The app's greys. Notes and keys are told apart by how dark they are, not by colour.
 enum Palette {
     static let background = Color(white: 0.09)
+    static let cornerRadius: CGFloat = 9
+    static let sliderFill = Color(white: 0.6)
     static let control = Color(white: 0.17)
     /// The song player's notes and keys, and its place in the song.
     static let song = Color(white: 0.7)
@@ -32,7 +34,8 @@ extension View {
             .frame(minWidth: 40, minHeight: 40)
             .foregroundStyle(active ? Color.black : Color.white)
             .background(
-                active ? Color.white : Palette.control, in: RoundedRectangle(cornerRadius: 9, style: .continuous)
+                active ? Color.white : Palette.control,
+                in: RoundedRectangle(cornerRadius: Palette.cornerRadius, style: .continuous)
             )
             .contentShape(Rectangle())
     }

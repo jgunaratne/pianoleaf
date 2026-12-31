@@ -3,12 +3,12 @@ import UIKit
 
 @main
 struct PianoleafApp: App {
-    @StateObject private var model = PianoModel()
+    @State private var model = PianoModel()
 
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .environmentObject(model)
+                .environment(model)
                 .preferredColorScheme(.dark)
                 .onAppear {
                     UIApplication.shared.isIdleTimerDisabled = true

@@ -5,7 +5,7 @@ the licence below.
 
 ## Recordings
 
-Files are in `web/public/samples` and `apple/Pianoleaf/Samples`.
+Files are in `web/public/samples` and `apple/Samples`.
 
 | Files | Source | Licence |
 |---|---|---|

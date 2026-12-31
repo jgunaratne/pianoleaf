@@ -40,17 +40,3 @@ enum NoteValue {
     var isHollow: Bool { self == .half || self == .whole }
     var hasStem: Bool { self != .whole }
 }
-
-/// One note that sounded, kept so the staff can draw it scrolling past.
-struct PlayedNote: Identifiable {
-    let id: Int
-    let midi: Int
-    let start: TimeInterval
-    var end: TimeInterval?
-    /// Seconds per beat when the note was played; decides which note value is drawn.
-    let beat: TimeInterval
-    /// True when the song player played it rather than the person at the keys.
-    let fromSong: Bool
-    /// The word or syllable sung on this note, for songs with lyrics.
-    var lyric: String? = nil
-}

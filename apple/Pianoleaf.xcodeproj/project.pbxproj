@@ -3,60 +3,53 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		200000000000000000000001 /* PianoleafApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000001 /* PianoleafApp.swift */; };
-		200001000000000000000001 /* PianoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100001000000000000000001 /* PianoModel.swift */; };
-		200002000000000000000001 /* MusicTheory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100002000000000000000001 /* MusicTheory.swift */; };
-		200003000000000000000001 /* SampleBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100003000000000000000001 /* SampleBank.swift */; };
-		200004000000000000000001 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100004000000000000000001 /* AudioEngine.swift */; };
-		200005000000000000000001 /* BeatEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100005000000000000000001 /* BeatEngine.swift */; };
-		200006000000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100006000000000000000001 /* ContentView.swift */; };
-		200007000000000000000001 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100007000000000000000001 /* KeyboardView.swift */; };
-		200008000000000000000001 /* StaffView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100008000000000000000001 /* StaffView.swift */; };
-		2000F1000000000000000001 /* ControlBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000F1000000000000000001 /* ControlBar.swift */; };
-		2000F2000000000000000001 /* PlayAlongSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000F2000000000000000001 /* PlayAlongSheet.swift */; };
-		2000F3000000000000000001 /* SongPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000F3000000000000000001 /* SongPicker.swift */; };
-		2000F4000000000000000001 /* InstrumentSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1000F4000000000000000001 /* InstrumentSheet.swift */; };
-		200009000000000000000001 /* Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100009000000000000000001 /* Style.swift */; };
-		20000A000000000000000001 /* MIDIFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000A000000000000000001 /* MIDIFile.swift */; };
-		20000B000000000000000001 /* VoiceTuner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000B000000000000000001 /* VoiceTuner.swift */; };
-		20000C000000000000000001 /* MusicGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000C000000000000000001 /* MusicGenerator.swift */; };
-		F10000000000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* Assets.xcassets */; };
-		F1000F000000000000000001 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1000F000000000000000001 /* AppIcon.icon */; };
 		F10001000000000000000001 /* Samples in Resources */ = {isa = PBXBuildFile; fileRef = A10001000000000000000001 /* Samples */; };
 		F10002000000000000000001 /* Songs in Resources */ = {isa = PBXBuildFile; fileRef = A10002000000000000000001 /* Songs */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		AA0000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C00000000000000000000001;
+			remoteInfo = Pianoleaf;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		A00000000000000000000001 /* Pianoleaf.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pianoleaf.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		100000000000000000000001 /* PianoleafApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoleafApp.swift; sourceTree = "<group>"; };
-		100001000000000000000001 /* PianoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoModel.swift; sourceTree = "<group>"; };
-		100002000000000000000001 /* MusicTheory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicTheory.swift; sourceTree = "<group>"; };
-		100003000000000000000001 /* SampleBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleBank.swift; sourceTree = "<group>"; };
-		100004000000000000000001 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
-		100005000000000000000001 /* BeatEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeatEngine.swift; sourceTree = "<group>"; };
-		100006000000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		100007000000000000000001 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
-		100008000000000000000001 /* StaffView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaffView.swift; sourceTree = "<group>"; };
-		1000F1000000000000000001 /* ControlBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlBar.swift; sourceTree = "<group>"; };
-		1000F2000000000000000001 /* PlayAlongSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayAlongSheet.swift; sourceTree = "<group>"; };
-		1000F3000000000000000001 /* SongPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongPicker.swift; sourceTree = "<group>"; };
-		1000F4000000000000000001 /* InstrumentSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentSheet.swift; sourceTree = "<group>"; };
-		100009000000000000000001 /* Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Style.swift; sourceTree = "<group>"; };
-		10000A000000000000000001 /* MIDIFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIFile.swift; sourceTree = "<group>"; };
-		10000B000000000000000001 /* VoiceTuner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceTuner.swift; sourceTree = "<group>"; };
-		10000C000000000000000001 /* MusicGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicGenerator.swift; sourceTree = "<group>"; };
-		A10000000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A1000F000000000000000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* PianoleafTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PianoleafTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10001000000000000000001 /* Samples */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Samples; sourceTree = "<group>"; };
-		A10002000000000000000001 /* Songs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Songs; path = ../../shared/Songs; sourceTree = "<group>"; };
+		A10002000000000000000001 /* Songs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Songs; path = ../shared/Songs; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AA0000000000000000000003 /* Pianoleaf */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Pianoleaf;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000004 /* PianoleafTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PianoleafTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
-		D10000000000000000000001 /* Frameworks */ = {
+		AA0000000000000000000005 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000006 = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -69,43 +62,19 @@
 		B00000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				B10000000000000000000001 /* Pianoleaf */,
-				B20000000000000000000001 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		B10000000000000000000001 /* Pianoleaf */ = {
-			isa = PBXGroup;
-			children = (
-				100000000000000000000001 /* PianoleafApp.swift */,
-				100001000000000000000001 /* PianoModel.swift */,
-				100002000000000000000001 /* MusicTheory.swift */,
-				100003000000000000000001 /* SampleBank.swift */,
-				100004000000000000000001 /* AudioEngine.swift */,
-				100005000000000000000001 /* BeatEngine.swift */,
-				100006000000000000000001 /* ContentView.swift */,
-				100007000000000000000001 /* KeyboardView.swift */,
-				100008000000000000000001 /* StaffView.swift */,
-				1000F1000000000000000001 /* ControlBar.swift */,
-				1000F2000000000000000001 /* PlayAlongSheet.swift */,
-				1000F3000000000000000001 /* SongPicker.swift */,
-				1000F4000000000000000001 /* InstrumentSheet.swift */,
-				100009000000000000000001 /* Style.swift */,
-				10000A000000000000000001 /* MIDIFile.swift */,
-				10000B000000000000000001 /* VoiceTuner.swift */,
-				10000C000000000000000001 /* MusicGenerator.swift */,
-				A10000000000000000000001 /* Assets.xcassets */,
-				A1000F000000000000000001 /* AppIcon.icon */,
+				AA0000000000000000000003 /* Pianoleaf */,
+				AA0000000000000000000004 /* PianoleafTests */,
 				A10001000000000000000001 /* Samples */,
 				A10002000000000000000001 /* Songs */,
+				B20000000000000000000001 /* Products */,
 			);
-			path = Pianoleaf;
 			sourceTree = "<group>";
 		};
 		B20000000000000000000001 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				A00000000000000000000001 /* Pianoleaf.app */,
+				AA0000000000000000000002 /* PianoleafTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -117,18 +86,42 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = E10000000000000000000001 /* Build configuration list for PBXNativeTarget "Pianoleaf" */;
 			buildPhases = (
-				D00000000000000000000001 /* Sources */,
-				D10000000000000000000001 /* Frameworks */,
-				D20000000000000000000001 /* Resources */,
+				AA0000000000000000000007 /* Sources */,
+				AA0000000000000000000005 /* Frameworks */,
+				AA0000000000000000000009 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000003 /* Pianoleaf */,
+			);
 			name = Pianoleaf;
 			productName = Pianoleaf;
 			productReference = A00000000000000000000001 /* Pianoleaf.app */;
 			productType = "com.apple.product-type.application";
+		};
+		AA0000000000000000000010 /* PianoleafTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000022 /* Build configuration list for PBXNativeTarget "PianoleafTests" */;
+			buildPhases = (
+				AA0000000000000000000008 /* Sources */,
+				AA0000000000000000000006 /* Frameworks */,
+				AA000000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA000000000000000000000B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000004 /* PianoleafTests */,
+			);
+			name = PianoleafTests;
+			productName = PianoleafTests;
+			productReference = AA0000000000000000000002 /* PianoleafTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -139,9 +132,13 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA0000000000000000000010 = {
+						TestTargetID = C00000000000000000000001;
+					};
+				};
 			};
 			buildConfigurationList = E00000000000000000000001 /* Build configuration list for PBXProject "Pianoleaf" */;
-			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -149,55 +146,60 @@
 				Base,
 			);
 			mainGroup = B00000000000000000000001;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = B20000000000000000000001 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				C00000000000000000000001 /* Pianoleaf */,
+				AA0000000000000000000010 /* PianoleafTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		D20000000000000000000001 /* Resources */ = {
+		AA0000000000000000000009 = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F10000000000000000000001 /* Assets.xcassets in Resources */,
-				F1000F000000000000000001 /* AppIcon.icon in Resources */,
 				F10001000000000000000001 /* Samples in Resources */,
 				F10002000000000000000001 /* Songs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000000000000000000000A = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		D00000000000000000000001 /* Sources */ = {
+		AA0000000000000000000007 = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				200000000000000000000001 /* PianoleafApp.swift in Sources */,
-				200001000000000000000001 /* PianoModel.swift in Sources */,
-				200002000000000000000001 /* MusicTheory.swift in Sources */,
-				200003000000000000000001 /* SampleBank.swift in Sources */,
-				200004000000000000000001 /* AudioEngine.swift in Sources */,
-				200005000000000000000001 /* BeatEngine.swift in Sources */,
-				200006000000000000000001 /* ContentView.swift in Sources */,
-				200007000000000000000001 /* KeyboardView.swift in Sources */,
-				200008000000000000000001 /* StaffView.swift in Sources */,
-				2000F1000000000000000001 /* ControlBar.swift in Sources */,
-				2000F2000000000000000001 /* PlayAlongSheet.swift in Sources */,
-				2000F3000000000000000001 /* SongPicker.swift in Sources */,
-				2000F4000000000000000001 /* InstrumentSheet.swift in Sources */,
-				200009000000000000000001 /* Style.swift in Sources */,
-				20000A000000000000000001 /* MIDIFile.swift in Sources */,
-				20000B000000000000000001 /* VoiceTuner.swift in Sources */,
-				20000C000000000000000001 /* MusicGenerator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000008 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA000000000000000000000B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C00000000000000000000001 /* Pianoleaf */;
+			targetProxy = AA0000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		E20000000000000000000001 /* Debug */ = {
@@ -243,7 +245,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Pianoleaf/Pianoleaf.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Pianoleaf/App/Pianoleaf.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
@@ -279,7 +281,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Pianoleaf/Pianoleaf.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Pianoleaf/App/Pianoleaf.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
@@ -311,6 +313,34 @@
 			};
 			name = Release;
 		};
+		AA0000000000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gunaratne.pianoleaf.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pianoleaf.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pianoleaf";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gunaratne.pianoleaf.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pianoleaf.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pianoleaf";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -328,6 +358,15 @@
 			buildConfigurations = (
 				E40000000000000000000001 /* Debug */,
 				E50000000000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000022 /* Build configuration list for PBXNativeTarget "PianoleafTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000020 /* Debug */,
+				AA0000000000000000000021 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

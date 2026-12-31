@@ -91,8 +91,8 @@ enum VoiceTuner {
 
         let (cents, averageError) = corrections(pitches, melody: melody, key: key, scale: scale, strength: strength)
         let tuned = try render(voice, cents: cents)
-        try? FileManager.default.removeItem(at: output)
         do {
+            if FileManager.default.fileExists(atPath: output.path) { try FileManager.default.removeItem(at: output) }
             let file = try AVAudioFile(forWriting: output, settings: fileSettings)
             try file.write(from: tuned)
         } catch {
